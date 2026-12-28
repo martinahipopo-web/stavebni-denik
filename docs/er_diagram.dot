@@ -1,64 +1,33 @@
+// ER diagram. Vykreslení: dot -Tpng -Gdpi=200 docs/er_diagram.dot -o docs/er_diagram.png
 digraph ER {
-  graph [rankdir=LR, splines=spline, nodesep=0.45, ranksep=1.1, fontname="DejaVu Sans", bgcolor="white", pad=0.3];
-  node  [shape=plain, fontname="DejaVu Sans", fontsize=13];
-  edge  [dir=both, arrowsize=0.9, color="#444444", fontname="DejaVu Sans", fontsize=11];
+  graph [rankdir=TB, splines=spline, nodesep=0.3, ranksep=0.7, fontname="DejaVu Sans", bgcolor="white", pad=0.15];
+  node  [shape=plain, fontname="DejaVu Sans", fontsize=15];
+  edge  [dir=both, arrowsize=1.0, color="#444444", fontname="DejaVu Sans", fontsize=13];
+  STAVBA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>STAVBA</b></font></td></tr><tr><td align="left"><b>PK id_stavby</b></td></tr><tr><td align="left">nazev, misto, druh</td></tr><tr><td align="left">FK id_stavebnika</td></tr><tr><td align="left">FK id_zhotovitele</td></tr></table>>];
+  FIRMA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>FIRMA</b></font></td></tr><tr><td align="left"><b>PK id_firmy</b></td></tr><tr><td align="left">firma, ico_firmy</td></tr><tr><td align="left">role_firmy</td></tr></table>>];
+  OSOBA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>OSOBA</b></font></td></tr><tr><td align="left"><b>PK id_osoby</b></td></tr><tr><td align="left">jmeno, role</td></tr><tr><td align="left">email, telefon</td></tr><tr><td align="left">FK id_firmy</td></tr></table>>];
+  ETAPA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>ETAPA</b></font></td></tr><tr><td align="left"><b>PK kod_etapy</b></td></tr><tr><td align="left">nazev_etapy, stav</td></tr><tr><td align="left">plan_zahajeni</td></tr><tr><td align="left">plan_dokonceni</td></tr><tr><td align="left">od_procent</td></tr><tr><td align="left">FK id_stavby, id_firmy</td></tr><tr><td align="left">FK navazuje_na</td></tr></table>>];
+  DENNI [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#C55A11"><font color="white"><b>DENNÍ ZÁZNAM</b></font></td></tr><tr><td align="left"><b>PK cislo_listu</b></td></tr><tr><td align="left">datum</td></tr><tr><td align="left">pracovni_doba</td></tr><tr><td align="left">pocasi_zapsane</td></tr><tr><td align="left">zapsal_odvozeno</td></tr><tr><td align="left">FK id_stavby</td></tr><tr><td align="left">FK id_osoby_zapsal</td></tr></table>>];
+  POCASI [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#548235"><font color="white"><b>POČASÍ</b></font></td></tr><tr><td align="left"><b>PK datum</b></td></tr><tr><td align="left">teplota_min_c</td></tr><tr><td align="left">teplota_max_c</td></tr><tr><td align="left">srazky_mm</td></tr><tr><td align="left">vitr_max_kmh</td></tr></table>>];
+  NASAZENI [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>NASAZENÍ</b></font></td></tr><tr><td align="left"><b>PK id_nasazeni</b></td></tr><tr><td align="left">pocet_pracovniku</td></tr><tr><td align="left">mechanizace</td></tr><tr><td align="left">popis_praci</td></tr><tr><td align="left">FK cislo_listu</td></tr><tr><td align="left">FK kod_etapy</td></tr><tr><td align="left">FK id_firmy</td></tr></table>>];
+  ZAPIS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#1F4E79"><font color="white"><b>ZÁPIS</b></font></td></tr><tr><td align="left"><b>PK id_zapisu</b></td></tr><tr><td align="left">typ_zapisu, popis</td></tr><tr><td align="left">stav</td></tr><tr><td align="left">termin_odstraneni</td></tr><tr><td align="left">FK cislo_listu</td></tr><tr><td align="left">FK id_osoby_zapsal</td></tr></table>>];
 
-  STAVBA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>STAVBA</b></font></td></tr>
-    <tr><td align="left">nazev</td></tr><tr><td align="left">misto</td></tr>
-    <tr><td align="left">FK stavebnik, zhotovitel</td></tr></table>>];
-
-  FIRMA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>FIRMA</b></font></td></tr>
-    <tr><td align="left"><b>PK id_firmy</b></td></tr><tr><td align="left">firma</td></tr>
-    <tr><td align="left">ico_firmy</td></tr><tr><td align="left">role_firmy</td></tr></table>>];
-
-  OSOBA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>OSOBA</b></font></td></tr>
-    <tr><td align="left"><b>PK id_osoby</b></td></tr><tr><td align="left">jmeno, role</td></tr>
-    <tr><td align="left">email, telefon</td></tr><tr><td align="left">FK id_firmy</td></tr></table>>];
-
-  ETAPA [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>ETAPA</b></font></td></tr>
-    <tr><td align="left"><b>PK kod_etapy</b></td></tr><tr><td align="left">nazev_etapy</td></tr>
-    <tr><td align="left">plan_zahajeni, plan_dokonceni</td></tr>
-    <tr><td align="left">FK id_firmy, navazuje_na</td></tr></table>>];
-
-  DENNI_ZAZNAM [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#C55A11"><font color="white"><b>DENNÍ ZÁZNAM (list deníku)</b></font></td></tr>
-    <tr><td align="left"><b>PK cislo_listu</b></td></tr><tr><td align="left">datum</td></tr>
-    <tr><td align="left">pracovni_doba</td></tr><tr><td align="left">pocasi_zapsane, teplota</td></tr>
-    <tr><td align="left">pocasi_nesouhlasi</td></tr><tr><td align="left">FK id_osoby_zapsal</td></tr></table>>];
-
-  NASAZENI [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>NASAZENÍ</b></font></td></tr>
-    <tr><td align="left"><b>PK id_nasazeni</b></td></tr>
-    <tr><td align="left">FK cislo_listu, kod_etapy, id_firmy</td></tr>
-    <tr><td align="left">pocet_pracovniku</td></tr><tr><td align="left">mechanizace</td></tr>
-    <tr><td align="left">popis_praci</td></tr><tr><td align="left">preruseno_pocasim</td></tr></table>>];
-
-  ZAPIS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#1F4E79"><font color="white"><b>ZÁPIS (kontrola / vada)</b></font></td></tr>
-    <tr><td align="left"><b>PK id_zapisu</b></td></tr>
-    <tr><td align="left">FK cislo_listu, id_osoby_zapsal</td></tr>
-    <tr><td align="left">typ_zapisu, popis, misto</td></tr>
-    <tr><td align="left">termin_odstraneni, datum_odstraneni</td></tr><tr><td align="left">stav</td></tr></table>>];
-
-  POCASI [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#548235"><font color="white"><b>POČASÍ (Open-Meteo)</b></font></td></tr>
-    <tr><td align="left"><b>PK datum</b></td></tr><tr><td align="left">teplota_min/max_c</td></tr>
-    <tr><td align="left">srazky_mm</td></tr><tr><td align="left">vitr_max_kmh, wmo_kod</td></tr></table>>];
-
-  // kardinality: tee = právě jeden, crow = mnoho, odot = nula
-  STAVBA -> DENNI_ZAZNAM   [arrowtail=tee, arrowhead=crow, label="má"];
-  STAVBA -> ETAPA          [arrowtail=tee, arrowhead=crow, label="člení se na"];
-  DENNI_ZAZNAM -> NASAZENI [arrowtail=tee, arrowhead=crow, label="obsahuje"];
-  DENNI_ZAZNAM -> ZAPIS    [arrowtail=tee, arrowhead=crowodot, label="obsahuje"];
-  POCASI -> DENNI_ZAZNAM   [arrowtail=tee, arrowhead=teeodot, label="datum"];
-  ETAPA -> NASAZENI        [arrowtail=tee, arrowhead=crow, label="zahrnuje"];
-  FIRMA -> NASAZENI        [arrowtail=tee, arrowhead=crow, label="provádí"];
-  FIRMA -> OSOBA           [arrowtail=tee, arrowhead=crow, label="zaměstnává"];
-  FIRMA -> ETAPA           [arrowtail=tee, arrowhead=crowodot, label="zhotovuje"];
-  OSOBA -> DENNI_ZAZNAM    [arrowtail=tee, arrowhead=crowodot, label="zapisuje"];
-  OSOBA -> ZAPIS           [arrowtail=tee, arrowhead=crowodot, label="zapisuje"];
+  // tee = právě 1, teeodot = 0 nebo 1, crow = 1 až N, crowodot = 0 až N
+  FIRMA -> STAVBA    [arrowtail=tee, arrowhead=crowodot, label=" stavebník"];
+  FIRMA -> STAVBA    [arrowtail=tee, arrowhead=crowodot, label=" zhotovitel"];
+  FIRMA -> OSOBA     [arrowtail=tee, arrowhead=crow, label=" zaměstnává"];
+  FIRMA -> ETAPA     [arrowtail=tee, arrowhead=crowodot, label=" zhotovuje"];
+  FIRMA -> NASAZENI  [arrowtail=tee, arrowhead=crowodot, label=" pracuje"];
+  STAVBA -> ETAPA    [arrowtail=tee, arrowhead=crow, label=" člení se na"];
+  STAVBA -> DENNI    [arrowtail=tee, arrowhead=crow, label=" má deník"];
+  ETAPA -> ETAPA     [arrowtail=teeodot, arrowhead=crowodot, label=" navazuje na"];
+  ETAPA -> NASAZENI  [arrowtail=tee, arrowhead=crowodot, label=" zahrnuje"];
+  OSOBA -> DENNI     [arrowtail=teeodot, arrowhead=crowodot, label=" zapisuje"];
+  OSOBA -> ZAPIS     [arrowtail=teeodot, arrowhead=crowodot, label=" zapisuje"];
+  DENNI -> NASAZENI  [arrowtail=tee, arrowhead=crow, label=" obsahuje"];
+  DENNI -> ZAPIS     [arrowtail=tee, arrowhead=crowodot, label=" obsahuje"];
+  DENNI -> POCASI    [arrowtail=teeodot, arrowhead=tee, label=" datum"];
+  {rank=same; STAVBA; OSOBA;}
+  {rank=same; ETAPA; DENNI;}
+  {rank=same; NASAZENI; POCASI; ZAPIS;}
 }

@@ -69,47 +69,34 @@ denni_zaznamy.csv;46;K6 text v číselném poli;cca 13;13;extrahováno číslo
 denni_zaznamy.csv;76;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
 denni_zaznamy.csv;88;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
 denni_zaznamy.csv;94;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
-denni_zaznamy.csv;103;K6 záporný počet pracovníků;-6;6;převedeno na kladné číslo
-denni_zaznamy.csv;113;K6 odlehlá hodnota (> 30 osob);140;;nastaveno na NULL – pravděpodobný překlep
+denni_zaznamy.csv;103;K6 záporný počet pracovníků;-6;;nastaveno na NULL – k ověření u stavbyvedoucího
+denni_zaznamy.csv;113;K6 odlehlá hodnota (> 30 osob);140;;nastaveno na NULL – pravděpodobný překlep, k ověření
 denni_zaznamy.csv;123;K6 text v číselném poli;cca 6;6;extrahováno číslo
 denni_zaznamy.csv;141;K6 text v číselném poli;cca 5;5;extrahováno číslo
 denni_zaznamy.csv;169;K6 text v číselném poli;cca 5;5;extrahováno číslo
 denni_zaznamy.csv;202;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
 denni_zaznamy.csv;232;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
-denni_zaznamy.csv;7;K7 jednotka v číselném poli;5,6 °C;5.6;odstraněna jednotka °C
-denni_zaznamy.csv;34;K7 jednotka v číselném poli;15,0 °C;15.0;odstraněna jednotka °C
-denni_zaznamy.csv;49;K7 jednotka v číselném poli;9,7 °C;9.7;odstraněna jednotka °C
-denni_zaznamy.csv;72;K7 jednotka v číselném poli;17,0 °C;17.0;odstraněna jednotka °C
-denni_zaznamy.csv;96;K7 jednotka v číselném poli;16,9 °C;16.9;odstraněna jednotka °C
-denni_zaznamy.csv;138;K7 jednotka v číselném poli;23,2 °C;23.2;odstraněna jednotka °C
-denni_zaznamy.csv;159;K7 jednotka v číselném poli;16,4 °C;16.4;odstraněna jednotka °C
-denni_zaznamy.csv;205;K7 jednotka v číselném poli;15,5 °C;15.5;odstraněna jednotka °C
-denni_zaznamy.csv;208;K7 jednotka v číselném poli;20,7 °C;20.7;odstraněna jednotka °C
-denni_zaznamy.csv;227;K7 jednotka v číselném poli;18,7 °C;18.7;odstraněna jednotka °C
-denni_zaznamy.csv;10;K8 chybí kdo zapsal;;;ponecháno prázdné
-denni_zaznamy.csv;100;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
-denni_zaznamy.csv;180;K8 chybí kdo zapsal;;Jan Svoboda;doplněno ze stejného listu
-denni_zaznamy.csv;190;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
-denni_zaznamy.csv;192;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
-denni_zaznamy.csv;3;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;4;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;14;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;15;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;20;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;25;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;26;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;54;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;66;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;89;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;101;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;104;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;107;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
-denni_zaznamy.csv;list 37;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
-denni_zaznamy.csv;list 64;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 7.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
-denni_zaznamy.csv;list 95;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 6.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
-denni_zaznamy.csv;list 97;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.6 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
-denni_zaznamy.csv;list 100;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 10.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
-denni_zaznamy.csv;list 132;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 17.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;7;K7 jednotka v číselném poli;6,0 °C;6.0;odstraněna jednotka °C
+denni_zaznamy.csv;34;K7 jednotka v číselném poli;15,3 °C;15.3;odstraněna jednotka °C
+denni_zaznamy.csv;49;K7 jednotka v číselném poli;10,0 °C;10.0;odstraněna jednotka °C
+denni_zaznamy.csv;72;K7 jednotka v číselném poli;17,4 °C;17.4;odstraněna jednotka °C
+denni_zaznamy.csv;96;K7 jednotka v číselném poli;17,2 °C;17.2;odstraněna jednotka °C
+denni_zaznamy.csv;138;K7 jednotka v číselném poli;23,6 °C;23.6;odstraněna jednotka °C
+denni_zaznamy.csv;159;K7 jednotka v číselném poli;16,8 °C;16.8;odstraněna jednotka °C
+denni_zaznamy.csv;205;K7 jednotka v číselném poli;15,9 °C;15.9;odstraněna jednotka °C
+denni_zaznamy.csv;208;K7 jednotka v číselném poli;21,0 °C;21.0;odstraněna jednotka °C
+denni_zaznamy.csv;227;K7 jednotka v číselném poli;19,0 °C;19.0;odstraněna jednotka °C
+denni_zaznamy.csv;10;K8 chybí kdo zapsal;;;ponecháno prázdné (NULL) – k ověření
+denni_zaznamy.csv;100;K8 chybí kdo zapsal;;Petr Novotný;odvozeno z jiného řádku stejného listu, označeno zapsal_odvozeno
+denni_zaznamy.csv;180;K8 chybí kdo zapsal;;Jan Svoboda;odvozeno z jiného řádku stejného listu, označeno zapsal_odvozeno
+denni_zaznamy.csv;190;K8 chybí kdo zapsal;;Petr Novotný;odvozeno z jiného řádku stejného listu, označeno zapsal_odvozeno
+denni_zaznamy.csv;192;K8 chybí kdo zapsal;;Petr Novotný;odvozeno z jiného řádku stejného listu, označeno zapsal_odvozeno
+denni_zaznamy.csv;38;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;69,70,71;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 7.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;164,165,166;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 6.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;170,171;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.6 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;176,177;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 10.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;237;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 17.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
 zapisy_kontroly_vady.csv;14;K2 jiný formát data;2.4.2025;2025-04-02;převedeno na ISO 8601
 zapisy_kontroly_vady.csv;17;K2 jiný formát data;8.4.2025;2025-04-08;převedeno na ISO 8601
 zapisy_kontroly_vady.csv;22;K2 jiný formát data;30.4.2025;2025-04-30;převedeno na ISO 8601
@@ -118,9 +105,9 @@ zapisy_kontroly_vady.csv;30;K2 jiný formát data;22.5.2025;2025-05-22;převeden
 zapisy_kontroly_vady.csv;48;K2 jiný formát data;24.6.2025;2025-06-24;převedeno na ISO 8601
 zapisy_kontroly_vady.csv;52;K2 jiný formát data;30.6.2025;2025-06-30;převedeno na ISO 8601
 zapisy_kontroly_vady.csv;67;K2 jiný formát data;13.8.2025;2025-08-13;převedeno na ISO 8601
-zapisy_kontroly_vady.csv;10;K11 chybí typ zápisu;;neurčeno;označeno jako neurčeno
+zapisy_kontroly_vady.csv;10;K11 chybí typ zápisu;;Kontrolní den;odvozeno z textu popisu
 zapisy_kontroly_vady.csv;7;K12 osoba není v seznamu účastníků;Pavel Černý;;ponecháno – nutné ověřit u stavbyvedoucího
-zapisy_kontroly_vady.csv;34;K12 jiný zápis jména;Ing. E. Veselá;Ing. Eva Veselá;přiřazeno podle příjmení
-zapisy_kontroly_vady.csv;7;K13 termín odstranění před datem zjištění;2025-03-19;;označeno – nelze opravit automaticky
+zapisy_kontroly_vady.csv;34;K12 jiný zápis jména;Ing. E. Veselá;Ing. Eva Veselá;přiřazeno podle příjmení a iniciály
+zapisy_kontroly_vady.csv;7;K13 termín odstranění před datem zjištění;2025-03-19;;ponecháno a označeno – nelze opravit automaticky
 zapisy_kontroly_vady.csv;25;K13 stav 'odstraněno' bez data odstranění;odstraněno;nepotvrzeno;stav změněn na 'nepotvrzeno'
 zapisy_kontroly_vady.csv;30;K13 stav 'odstraněno' bez data odstranění;odstraněno;nepotvrzeno;stav změněn na 'nepotvrzeno'

@@ -1,8 +1,8 @@
-﻿kod_etapy;nazev_etapy;id_firmy;plan_zahajeni;plan_dokonceni;delka_prac_dny;navazuje_na
-E01;Zařízení staveniště a zemní práce;F10;2025-03-03;2025-03-20;14;
-E02;Základy a spodní stavba;F05;2025-03-21;2025-04-23;22;E01
-E03;Hrubá stavba 1.–4. NP;F05;2025-04-24;2025-06-20;40;E02
-E04;Plochá střecha;F09;2025-06-23;2025-07-14;16;E03
-E05;Hrubé rozvody TZB;F08;2025-05-26;2025-07-11;35;E03 (od 50 %)
-E06;Okna a zateplení fasády;F07;2025-07-15;2025-08-25;30;E04
-E07;Vnitřní omítky a SDK;F02;2025-07-14;2025-08-22;30;E05
+﻿kod_etapy;id_stavby;nazev_etapy;id_firmy;plan_zahajeni;plan_dokonceni;delka_prac_dny;navazuje_na;od_procent;prvni_den_praci;posledni_den_praci;stav;stav_k_datu;zdrojovy_radek;priznak_opravy
+E01;S01;Zařízení staveniště a zemní práce;F10;2025-03-03;2025-03-20;14;;;2025-03-03;2025-03-21;dokončeno;2025-08-29;5;
+E02;S01;Základy a spodní stavba;F05;2025-03-21;2025-04-23;22;E01;100;2025-03-24;2025-04-28;dokončeno;2025-08-29;6;
+E03;S01;Hrubá stavba 1.–4. NP;F05;2025-04-24;2025-06-20;40;E02;100;2025-04-29;2025-06-30;dokončeno;2025-08-29;7;
+E04;S01;Plochá střecha;F09;2025-06-23;2025-07-14;16;E03;100;2025-07-01;2025-07-24;dokončeno;2025-08-29;8;
+E05;S01;Hrubé rozvody TZB;F08;2025-05-26;2025-07-11;35;E03;50;2025-06-02;2025-07-16;dokončeno;2025-08-29;9;
+E06;S01;Okna a zateplení fasády;F07;2025-07-15;2025-08-25;30;E04;100;2025-07-25;2025-08-29;probíhá;2025-08-29;10;
+E07;S01;Vnitřní omítky a SDK;F02;2025-07-14;2025-08-22;30;E05;100;2025-07-17;2025-08-21;dokončeno;2025-08-29;11;

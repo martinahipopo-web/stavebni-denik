@@ -1,13 +1,13 @@
 ﻿id_osoby;jmeno;role;firma;ico_firmy;role_firmy;email;telefon
-O01;Petr Novotný;stavbyvedoucí;STAVOS Praha s.r.o.;81960018;hlavní zhotovitel;novotny@example.cz;+420 600 000 101
-O02;Jan Svoboda;mistr;STAVOS Praha s.r.o.;81960018;hlavní zhotovitel;svoboda@example.cz;+420 600 000 102
-O03;Ing. Eva Veselá;technický dozor stavebníka (TDS);Inženýring Veselá s.r.o.;03413161;technický dozor stavebníka;vesela@example.cz;+420 600 000 103
-O04;Ing. arch. Tomáš Lipa;autorský dozor (AD);Atelier Lipa s.r.o.;47525533;projektant / autorský dozor;lipa@example.cz;+420 600 000 104
-O05;Martin Král;koordinátor BOZP;STAVOS Praha s.r.o.;81960018;hlavní zhotovitel;kral@example.cz;+420 600 000 105
-O06;Karel Kratochvíl;vedoucí party;Zemní práce Kratochvíl s.r.o.;33890838;subdodavatel – zemní práce;kratochvil@example.cz;+420 600 000 106
-O07;Josef Dvořák;vedoucí party;Betonstav Dvořák s.r.o.;86379402;subdodavatel – železobeton a zdění;dvorak@example.cz;+420 600 000 107
-O08;Lukáš Horák;vedoucí party;Střechy Horák s.r.o.;26542358;subdodavatel – střecha;horak@example.cz;+420 600 000 108
-O09;David Beneš;vedoucí party;Instalace Beneš s.r.o.;11615591;subdodavatel – ZTI a ÚT;benes@example.cz;+420 600 000 109
-O10;Roman Pokorný;vedoucí party;Elektro Pokorný s.r.o.;40781615;subdodavatel – elektro;pokorny@example.cz;+420 600 000 110
-O11;Milan Malý;vedoucí party;Fasády Malý s.r.o.;84959312;subdodavatel – okna a fasáda;maly@example.cz;+420 600 000 111
-O12;Jana Marková;zástupce stavebníka;Lipová Development s.r.o.;10433210;stavebník;markova@example.cz;+420 600 000 112
+O01;Petr Novotný;stavbyvedoucí;STAVOS Praha s.r.o.;FIKT-002;hlavní zhotovitel;novotny@example.com;+420 000 000 101
+O02;Jan Svoboda;mistr;STAVOS Praha s.r.o.;FIKT-002;hlavní zhotovitel;svoboda@example.com;+420 000 000 102
+O03;Ing. Eva Veselá;technický dozor stavebníka (TDS);Inženýring Veselá s.r.o.;FIKT-009;technický dozor stavebníka a koordinace BOZP;vesela@example.com;+420 000 000 103
+O04;Ing. arch. Tomáš Lipa;autorský dozor (AD);Atelier Lipa s.r.o.;FIKT-010;projektant / autorský dozor;lipa@example.com;+420 000 000 104
+O05;Martin Král;koordinátor BOZP;Inženýring Veselá s.r.o.;FIKT-009;technický dozor stavebníka a koordinace BOZP;kral@example.com;+420 000 000 105
+O06;Karel Kratochvíl;vedoucí party;Zemní práce Kratochvíl s.r.o.;FIKT-003;subdodavatel – zemní práce;kratochvil@example.com;+420 000 000 106
+O07;Josef Dvořák;vedoucí party;Betonstav Dvořák s.r.o.;FIKT-004;subdodavatel – železobeton a zdění;dvorak@example.com;+420 000 000 107
+O08;Lukáš Horák;vedoucí party;Střechy Horák s.r.o.;FIKT-005;subdodavatel – střecha;horak@example.com;+420 000 000 108
+O09;David Beneš;vedoucí party;Instalace Beneš s.r.o.;FIKT-006;subdodavatel – ZTI a ÚT;benes@example.com;+420 000 000 109
+O10;Roman Pokorný;vedoucí party;Elektro Pokorný s.r.o.;FIKT-007;subdodavatel – elektro;pokorny@example.com;+420 000 000 110
+O11;Milan Malý;vedoucí party;Fasády Malý s.r.o.;FIKT-008;subdodavatel – okna a fasáda;maly@example.com;+420 000 000 111
+O12;Jana Marková;zástupce stavebníka;Lipová Development s.r.o.;FIKT-001;stavebník;markova@example.com;+420 000 000 112

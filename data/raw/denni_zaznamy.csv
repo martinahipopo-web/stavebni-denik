@@ -1,237 +1,237 @@
 ﻿cislo_listu;datum;pracovni_doba;pocasi;teplota_c;etapa;firma;pocet_pracovniku;mechanizace;popis_praci;zapsal
-1;2025-03-03;7:00–15:30;zataženo;1,2;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
-2;2025-03-04;7:00–15:30;zataženo;2,0;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 36 m³;Petr Novotný
-3;2025-03-05;7:00–15:30;jasno;2,8;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 18 m³;Jan Svoboda
-4;2025-03-06;7:00–15:30;jasno;3,6;Zařízení staveniště a zemní práce;Zemni prace Kratochvil;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
-5;2025-03-07;7:00–15:30;polojasno;3,5;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
-6;2025-03-10;7:00–15:30;zataženo;5,6 °C;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Jan Svoboda
-7;2025-03-11;7:00–15:30;zataženo;7,9;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Jan Svoboda
-8;2025-03-12;7:00–15:30;mrholení;6,5;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 48 m3;Petr Novotný
-9;2025-03-13;7:00–15:30;sněžení;2,5;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 24 m3 – omezeno deštěm;
-10;2025-03-14;7:00–15:30;mrholení;3,3;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m3;Petr Novotný
-11;2025-03-17;7:00–15:30;mrholení;-0,5;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
-12;2025-03-18;7:00–15:30;jasno;-1,8;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
-13;2025-03-19;7:00–15:30;jasno;1,0;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m³;Petr Novotný
-14;2025-03-20;7:00–15:30;zataženo;3,6;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 24 m³;Petr Novotný
-15;2025-03-21;7:00–15:30;jasno;6,0;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
-16;2025-03-24;7:00–15:30;zataženo;8,0;Základy a spodní stavba;Betonstav Dvořák;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;Jan Svoboda
-17;2025-03-25;7:00–15:30;mrholení;7,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m3;Jan Svoboda
-18;2025-03-26;7:00–15:30;mrholení;5,2;Základy a spodní stavba;Betonstav Dvořák s.r.o.;;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m3;Jan Svoboda
-19;2025-03-27;7:00–15:30;mrholení;6,6;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m³;Petr Novotný
-20;2025-03-28;7:00–15:30;zataženo;3,9;Základy a spodní stavba;Betonstav Dvořák, s. r. o.;8;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-21;2025-03-31;7:00–15:30;sněžení;5,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m3;Jan Svoboda
-22;2025-04-01;7:00–15:30;mrholení;5,7;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 15 m2;Jan Svoboda
-23;2025-04-02;7:00–15:30;zataženo;7,2;E02;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 120 m;Petr Novotný
-24;2025-04-03;7:00–15:30;jasno;7,1;Základy a spodní stavba;Betonstav Dvořák s.r.o.;10;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 12 m³;Petr Novotný
-25;2025-04-04;7:00–15:30;jasno;8,1;Základy a spodní stavba;BETONSTAV DVORAK sro;8;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m³;Petr Novotný
-26;2025-04-07;7:00–15:30;mrholení;2,4;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-27;2025-04-08;7:00–15:30;mrholení;5,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 20 m2;Jan Svoboda
-28;2025-04-09;7:00–15:30;zataženo;5,2;Základy a spodní stavba;Betonstav Dvořák;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 40 m2;Jan Svoboda
-29;2025-04-10;7:00–15:30;zataženo;6,9;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-30;11.4.2025;7:00–15:30;zataženo;8,1;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-31;2025-04-14;7:00–15:30;mrholení;13,8;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 60 m;Jan Svoboda
-32;2025-04-15;7:00–15:30;mrholení;14,2;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 150 m;Petr Novotný
-33;2025-04-16;7:00–15:30;mrholení;15,0 °C;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 60 m2;Jan Svoboda
-34;17.4.2025;7:00–15:30;zataženo;18,9;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 30 m2;Jan Svoboda
-35;2025-04-22;7:00–15:30;zataženo;12,1;Základy a spodní stavba;BETONSTAV DVORAK sro;9;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-36;2025-04-23;7:00–15:30;mrholení;11,7;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
-37;2025-04-24;7:00–15:30;jasno;12,5;Základy a spodní stavba;Betonstav Dvořák;4;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
-38;2025-04-25;7:00–15:30;déšť;8,8;Základy a spodní stavba;Betonstav Dvořák s.r.o.;2;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
-39;2025-04-28;7:00–15:30;jasno;8,1;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;Jan Svoboda
-40;29.4.2025;7:00–15:30;zataženo;11,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 8 m3;Jan Svoboda
-41;30.4.2025;7:00–15:30;zataženo;13,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 30 m2;Petr Novotný
-42;2025-05-02;7:00–15:30;polojasno;17,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 1.NP, 30 m2;Petr Novotný
-43;2025-05-05;7:00–15:30;zataženo;7,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
-44;2025-05-06;7:00–15:30;zataženo;7,6;E03;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
-45;2025-05-07;7:00–15:30;mrholení;7,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;cca 13;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Jan Svoboda
-46;2025-05-09;7:00–15:30;zataženo;6,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 120 m2;Petr Novotný
-47;2025-05-12;7:00–15:30;zataženo;10,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 6 m3;Jan Svoboda
-48;2025-05-13;7:00–15:30;jasno;9,7 °C;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 20 m2;Petr Novotný
-49;14.5.2025;7:00–15:30;zataženo;12,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
-50;2025-05-15;7:00–15:30;mrholení;10,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 60 m2;Petr Novotný
-51;2025-05-16;7:00–15:30;déšť;9,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;10;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
-52;2025-05-19;7:00–15:30;zataženo;11,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 15 m2;Petr Novotný
-53;2025-05-20;7:00–15:30;mrholení;13,8;Hrubá stavba 1.–4. NP;BETONSTAV DVORAK sro;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 2.NP, 18 m³;Petr Novotný
-54;2025-05-21;7:00–15:30;déšť;14,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;9;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
-55;2025-05-22;7:00–15:30;mrholení;10,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;8;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
-56;2025-05-23;7:00–15:30;mrholení;7,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 40 m2;Petr Novotný
-57;2025-05-26;7:00–15:30;mrholení;13,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 120 m2;Jan Svoboda
-58;2025-05-27;7:00–15:30;mrholení;13,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP;Jan Svoboda
-59;2025-05-28;7:00–15:30;mrholení;14,1;E03;Betonstav Dvořák s.r.o.;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m3 – omezeno deštěm;Petr Novotný
-60;2025-05-29;7:00–15:30;mrholení;13,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 150 m2;Petr Novotný
-61;2025-05-30;7:00–15:30;mrholení;16,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m3;Jan Svoboda
-62;2025-06-02;7:00–17:00;déšť;18,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;8;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 30 m2 – omezeno deštěm;Petr Novotný
-62;2025-06-02;7:00–17:00;déšť;18,0;Hrubé rozvody TZB;INSTALACE BENEŠ;4;;Rozvody vody PPR 1.NP, 120 m;Petr Novotný
-62;2025-06-02;7:00–17:00;déšť;18,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
-63;2025-06-03;6:30–17:00;mrholení;17,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 18 m³;Jan Svoboda
-63;2025-06-03;6:30–17:00;mrholení;17,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Tlaková zkouška rozvodů vody 1.NP;Jan Svoboda
-63;2052-06-03;6:30–17:00;mrholení;17,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 1.NP, 15 ks;Jan Svoboda
-64;2025-06-04;6:30–17:00;jasno;19,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 18 m3 – omezeno deštěm;Petr Novotný
-64;2025-06-04;6:30–17:00;jasno;19,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 1.NP, 120 m;Petr Novotný
-64;2025-06-04;6:30–17:00;jasno;19,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
-65;2025-06-05;6:30–17:00;mrholení;17,0 °C;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 15 m2;Petr Novotný
-65;2025-06-05;6:30–17:00;mrholení;17,0;Hrubé rozvody TZB;Instalace Benes s.r.o.;6;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
-65;2025-06-05;6:30–17:00;mrholení;17,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Kabelové trasy elektroinstalace 1.NP, 15 m;Petr Novotný
-66;2025-06-06;7:00–17:00;mrholení;16,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 12 m3;Petr Novotný
-66;2025-06-06;7:00–17:00;mrholení;16,9;Hrubé rozvody TZB;Instalace Beneš s.r.o.;;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
-66;2025-06-06;7:00–17:00;mrholení;16,9;Hrubé rozvody TZB;Instalace Beneš s.r.o.;;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
-66;6.6.2025;7:00–17:00;mrholení;16,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 1.NP, 13 ks;Petr Novotný
-66;6.6.2025;7:00–17:00;mrholení;16,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 1.NP, 13 ks;Petr Novotný
-67;2025-06-09;6:30–17:00;zataženo;12,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 30 m2;Petr Novotný
-67;2025-06-09;6:30–17:00;zataženo;12,1;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody vody PPR 1.NP, 150 m;Petr Novotný
-67;2025-06-09;6:30–17:00;zataženo;12,1;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
-68;2025-06-10;6:30–17:00;zataženo;13,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 3.NP;Petr Novotný
-68;2025-06-10;6:30–17:00;zataženo;13,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 1.NP, 60 m;Petr Novotný
-68;2025-06-10;6:30–17:00;zataženo;13,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Osazení elektroinstalačních krabic 1.NP, 28 ks;Petr Novotný
-69;2025-06-11;6:30–17:00;mrholení;14,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 48 m3;Petr Novotný
-69;2025-06-11;6:30–17:00;mrholení;14,8;E05;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 1.NP, 80 m;Petr Novotný
-69;2025-06-11;6:30–17:00;mrholení;14,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
-70;2025-06-12;7:00–17:00;jasno;13,2;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 36 m³;Jan Svoboda
-70;2025-06-12;7:00–17:00;jasno;13,2;Hrubé rozvody TZB;Instalace Benes s.r.o.;4;;Rozvody vody PPR 1.NP, 120 m;Jan Svoboda
-70;2025-06-12;7:00–17:00;jasno;13,2;Hrubé rozvody TZB;Elektro Pokorny;6;;Montáž bytových rozvaděčů 1.NP;Jan Svoboda
-71;2025-06-13;7:00–17:00;jasno;16,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;14;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 60 m2;Petr Novotný
-71;2025-06-13;7:00–17:00;jasno;16,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody vody PPR 2.NP, 150 m;Petr Novotný
-71;2025-06-13;7:00–17:00;jasno;16,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;;;Osazení elektroinstalačních krabic 2.NP, 6 ks;Petr Novotný
-72;2025-06-16;7:00–17:00;déšť;16,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;5;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
-72;2025-06-16;7:00–17:00;déšť;16,9 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody kanalizace 2.NP, 40 m;Petr Novotný
-72;2025-06-16;7:00–17:00;déšť;16,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 2.NP, 120 m;Petr Novotný
-73;2025-06-17;7:00–17:00;zataženo;16,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 20 m2;Petr Novotný
-73;2025-06-17;7:00–17:00;zataženo;16,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody vody PPR 2.NP, 120 m;Petr Novotný
-73;2025-06-17;7:00–17:00;zataženo;16,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Osazení elektroinstalačních krabic 2.NP, 27 ks;
-74;2025-06-18;7:00–17:00;zataženo;18,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Petr Novotný
-74;2025-06-18;7:00–17:00;zataženo;18,6;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 2.NP, 40 m;Petr Novotný
-74;2025-06-18;7:00–17:00;zataženo;18,6;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;-6;;Montáž bytových rozvaděčů 2.NP;Petr Novotný
-75;19.6.2025;6:30–17:00;zataženo;19,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Jan Svoboda
-75;2025-06-19;6:30–17:00;zataženo;19,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 2.NP, 40 m;Jan Svoboda
-75;19.6.2025;6:30–17:00;zataženo;19,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 2.NP, 80 m;Jan Svoboda
-76;2025-06-20;6:30–17:00;jasno;16,4;E03;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 6 m³;Petr Novotný
-76;2025-06-20;6:30–17:00;jasno;16,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 2.NP, 150 m;Petr Novotný
-76;2025-06-20;6:30–17:00;jasno;16,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Osazení elektroinstalačních krabic 2.NP, 16 ks;Petr Novotný
-77;2025-06-21;6:30–17:00;zataženo;16,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění obvodových stěn 4.NP, 15 m2;Petr Novotný
-77;2025-06-21;6:30–17:00;zataženo;16,6;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody vody PPR 2.NP, 60 m;Petr Novotný
-77;2025-06-21;6:30–17:00;zataženo;16,6;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 2.NP, 20 m;Petr Novotný
-78;2025-06-23;7:00–17:00;mrholení;21,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;140;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;Petr Novotný
-78;23.6.2025;7:00–17:00;mrholení;21,9;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 2.NP, 15 m;Petr Novotný
-78;2025-06-23;7:00–17:00;mrholení;21,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Kabelové trasy elektroinstalace 2.NP, 40 m;Petr Novotný
-79;2025-06-24;6:30–17:00;mrholení;19,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 18 m3;Jan Svoboda
-79;2025-06-24;6:30–17:00;mrholení;19,1;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody ústředního topení 2.NP, 15 m;Jan Svoboda
-79;2025-06-24;6:30–17:00;mrholení;19,1;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Osazení elektroinstalačních krabic 2.NP, 28 ks;Jan Svoboda
-80;2025-06-25;7:00–17:00;mrholení;21,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 40 m2;Petr Novotný
-80;2025-06-25;7:00–17:00;mrholení;21,6;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody kanalizace 3.NP, 40 m;Petr Novotný
-80;2025-06-25;7:00–17:00;mrholení;21,6;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 3.NP, 10 ks;Petr Novotný
-81;2025-06-26;7:00–17:00;přeháňky;23,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 36 m3;Petr Novotný
-81;2025-06-26;7:00–17:00;přeháňky;23,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;cca 6;;Tlaková zkouška rozvodů vody 3.NP;Petr Novotný
-81;2025-06-26;7:00–17:00;přeháňky;23,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 3.NP, 8 ks;Petr Novotný
-82;2025-06-27;6:30–17:00;mrholení;22,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 15 m2;Jan Svoboda
-82;2025-06-27;6:30–17:00;mrholení;22,1;E05;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 3.NP, 30 m;Jan Svoboda
-82;2025-06-27;6:30–17:00;mrholení;22,1;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Montáž bytových rozvaděčů 3.NP;Jan Svoboda
-83;30.6.2025;6:30–17:00;jasno;22,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;Petr Novotný
-83;2025-06-30;6:30–17:00;jasno;22,5;Hrubé rozvody TZB;INSTALACE BENEŠ;5;;Rozvody kanalizace 3.NP, 30 m;Petr Novotný
-83;30.6.2025;6:30–17:00;jasno;22,5;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 3.NP, 28 ks;Petr Novotný
-84;2025-07-01;6:30–17:00;jasno;20,7;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 60 m2;Petr Novotný
-84;2025-07-01;6:30–17:00;jasno;20,7;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody kanalizace 3.NP, 120 m;Petr Novotný
-84;2025-07-01;6:30–17:00;jasno;20,7;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 3.NP;Petr Novotný
-85;2025-07-02;7:00–17:00;jasno;23,4;E04;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 60 m2;Petr Novotný
-85;2025-07-02;7:00–17:00;jasno;23,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 3.NP, 150 m;Petr Novotný
-85;2025-07-02;7:00–17:00;jasno;23,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 3.NP, 15 m;Petr Novotný
-86;2025-07-03;7:00–17:00;mrholení;23,2;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 150 m2;Petr Novotný
-86;2025-07-03;7:00–17:00;mrholení;23,2 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 3.NP, 120 m;Petr Novotný
-86;2025-07-03;7:00–17:00;mrholení;23,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 3.NP, 13 ks;Petr Novotný
-87;2025-07-04;6:30–17:00;zataženo;19,1;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;Petr Novotný
-87;2025-07-04;6:30–17:00;zataženo;19,1;Hrubé rozvody TZB;Instalace Beneš s.r.o.;cca 5;;Rozvody ústředního topení 3.NP, 15 m;Petr Novotný
-87;2025-07-04;6:30–17:00;zataženo;19,1;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 3.NP;Petr Novotný
-88;5.7.2025;7:00–17:00;zataženo;19,2;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m2;Petr Novotný
-88;5.7.2025;7:00–17:00;zataženo;19,2;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Tlaková zkouška rozvodů vody 3.NP;Petr Novotný
-88;2025-07-05;7:00–17:00;zataženo;19,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 3.NP, 80 m;Petr Novotný
-89;2025-07-07;6:30–17:00;mrholení;19,5;E04;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m2;Petr Novotný
-89;2025-07-07;6:30–17:00;mrholení;19,5;Hrubé rozvody TZB;INSTALACE BENEŠ;3;;Rozvody kanalizace 4.NP, 150 m;Petr Novotný
-89;7.7.2025;6:30–17:00;mrholení;19,5;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Montáž bytových rozvaděčů 4.NP;Petr Novotný
-90;2025-07-08;6:30–17:00;déšť;15,0;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
-90;2025-07-08;6:30–17:00;déšť;15,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 4.NP, 120 m;Jan Svoboda
-90;8.7.2025;6:30–17:00;déšť;15,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 4.NP, 27 ks;Jan Svoboda
-91;2025-07-09;7:00–17:00;mrholení;15,4;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 20 m2;Petr Novotný
-91;2025-07-09;7:00–17:00;mrholení;15,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 4.NP, 40 m;Petr Novotný
-91;9.7.2025;7:00–17:00;mrholení;15,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 4.NP, 9 ks;Petr Novotný
-92;2025-07-10;6:30–17:00;mrholení;16,8;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m2;Petr Novotný
-92;2025-07-10;6:30–17:00;mrholení;16,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody ústředního topení 4.NP, 120 m;Petr Novotný
-92;2025-07-10;6:30–17:00;mrholení;16,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 4.NP, 120 m;Petr Novotný
-93;2025-07-11;6:30–17:00;mrholení;16,4;Plochá střecha;Střechy Horák s.r.o.;8;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 40 m2;Petr Novotný
-93;2025-07-11;6:30–17:00;mrholení;16,4 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody ústředního topení 4.NP, 150 m;Petr Novotný
-93;2025-07-11;6:30–17:00;mrholení;16,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 4.NP;Petr Novotný
-94;2025-07-14;7:00–17:00;mrholení;19,4;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;Petr Novotný
-94;14.7.2025;7:00–17:00;mrholení;19,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Tlaková zkouška rozvodů vody 4.NP;Petr Novotný
-94;2025-07-14;7:00–17:00;mrholení;19,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 4.NP, 21 ks;Petr Novotný
-95;2025-07-15;7:00–17:00;jasno;19,5;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 60 m – omezeno deštěm;Jan Svoboda
-95;2025-07-15;7:00–17:00;jasno;19,5;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 4.NP, 150 m;Jan Svoboda
-95;2025-07-15;7:00–17:00;jasno;19,5;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 4.NP, 80 m;Jan Svoboda
-96;2025-07-16;6:30–17:00;mrholení;16,9;Plochá střecha;Střechy Horák s.r.o.;8;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m2;Petr Novotný
-96;2025-07-16;6:30–17:00;mrholení;16,9;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody kanalizace 4.NP, 80 m;Petr Novotný
-96;2025-07-16;6:30–17:00;mrholení;16,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;cca 5;;Kabelové trasy elektroinstalace 4.NP, 60 m;Petr Novotný
-97;2025-07-17;7:00–17:00;jasno;15,9;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
-97;17.7.2025;7:00–17:00;jasno;15,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 1.NP, 60 m2;Petr Novotný
-98;2025-07-18;6:30–17:00;mrholení;17,3;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m2;Petr Novotný
-98;2025-07-18;6:30–17:00;mrholení;17,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 120 m2;Petr Novotný
-99;2025-07-19;7:00–17:00;polojasno;17,7;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;Petr Novotný
-99;2025-07-19;7:00–17:00;polojasno;17,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 1.NP, 40 m2;Petr Novotný
-100;21.7.2025;6:30–17:00;jasno;19,4;Plochá střecha;Střechy Horák s.r.o.;4;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
-100;2025-07-21;6:30–17:00;jasno;19,4;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 60 m2;Petr Novotný
-101;2025-07-22;6:30–17:00;mrholení;17,8;E04;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;Petr Novotný
-101;2025-07-22;6:30–17:00;mrholení;17,8;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 1.NP, 20 m2;Petr Novotný
-102;2025-07-23;7:00–17:00;mrholení;18,7;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 40 m;
-102;2025-07-23;7:00–17:00;mrholení;18,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;Strojní omítky 1.NP, 80 m2;Jan Svoboda
-103;2025-07-24;6:30–17:00;déšť;17,7;Plochá střecha;Střechy Horák s.r.o.;4;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m2 – omezeno deštěm;Jan Svoboda
-103;24.7.2025;6:30–17:00;déšť;17,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 40 m2;Jan Svoboda
-104;2025-07-25;6:30–17:00;déšť;19,0;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m2 – omezeno deštěm;Petr Novotný
-104;2025-07-25;6:30–17:00;déšť;19,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;Strojní omítky 1.NP, 30 m2;Petr Novotný
-105;26.7.2025;7:00–17:00;mrholení;19,2;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;Petr Novotný
-105;2025-07-26;7:00–17:00;mrholení;19,2;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;Strojní omítky 2.NP, 60 m2;Petr Novotný
-106;2025-07-28;6:30–17:00;déšť;17,9;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m2 – omezeno deštěm;Petr Novotný
-106;28.7.2025;6:30–17:00;déšť;17,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 2.NP, 15 m2;Petr Novotný
-107;2025-07-29;6:30–17:00;mrholení;17,1;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 20 m2;
-107;2025-07-29;6:30–17:00;mrholení;17,1;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 2.NP, 30 m2;Petr Novotný
-108;2025-07-30;7:00–17:00;mrholení;15,5;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 150 m2;
-108;2025-07-30;7:00–17:00;mrholení;15,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;Strojní omítky 2.NP, 20 m2;Petr Novotný
-109;2025-07-31;7:00–17:00;zataženo;16,3;Okna a zateplení fasády;Fasady Maly sro;9;fasádní lešení, stavební výtah;Osazení oken 1.NP, 16 ks;Petr Novotný
-109;2025-07-31;7:00–17:00;zataženo;16,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 2.NP, 60 m2;Petr Novotný
-110;2025-08-01;6:30–17:00;déšť;17,3;Okna a zateplení fasády;Fasády Malý s.r.o.;4;fasádní lešení, stavební výtah;Osazení oken 1.NP, 19 ks – omezeno deštěm;Petr Novotný
-110;2025-08-01;6:30–17:00;déšť;17,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 80 m2;Petr Novotný
-111;2025-08-02;6:30–17:00;déšť;17,1;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 15 m2 – omezeno deštěm;Petr Novotný
-111;2025-08-02;6:30–17:00;déšť;17,1;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 60 m2;Petr Novotný
-112;2025-08-04;7:00–17:00;mrholení;15,5;Okna a zateplení fasády;Fasády Malý s.r.o.;8;fasádní lešení, stavební výtah;Osazení oken 1.NP, 17 ks;Jan Svoboda
-112;2025-08-04;7:00–17:00;mrholení;15,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m2;Jan Svoboda
-113;2025-08-05;6:30–17:00;déšť;17,6;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 15 m2 – omezeno deštěm;Petr Novotný
-113;5.8.2025;6:30–17:00;déšť;17,6;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m2;Petr Novotný
-114;2025-08-06;7:00–17:00;zataženo;15,5;Okna a zateplení fasády;Fasády Malý s.r.o.;7;fasádní lešení, stavební výtah;Osazení oken 2.NP, 8 ks;Jan Svoboda
-114;2025-08-06;7:00–17:00;zataženo;15,5 °C;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 3.NP, 120 m2;Jan Svoboda
-115;2025-08-07;6:30–17:00;zataženo;15,6;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2;Petr Novotný
-115;2025-08-07;6:30–17:00;zataženo;15,6;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 3.NP, 20 m2;Petr Novotný
-116;2025-08-08;7:00–17:00;zataženo;20,7 °C;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 17 ks;Petr Novotný
-116;2025-08-08;7:00–17:00;zataženo;20,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m2;Petr Novotný
-117;2025-08-11;6:30–17:00;jasno;17,1;Okna a zateplení fasády;Fasady Maly sro;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 40 m2;Jan Svoboda
-117;2025-08-11;6:30–17:00;jasno;17,1;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m2;Jan Svoboda
-118;12.8.2025;6:30–17:00;jasno;18,2;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;Petr Novotný
-118;2025-08-12;6:30–17:00;jasno;18,2;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m2;Petr Novotný
-119;2025-08-13;7:00–17:00;jasno;21,1;Okna a zateplení fasády;Fasady Maly sro;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 60 m2;Petr Novotný
-119;2025-08-13;7:00–17:00;jasno;21,1;E07;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m2;Petr Novotný
-120;2025-08-14;7:00–17:00;polojasno;24,4;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 13 ks;Jan Svoboda
-120;2025-08-14;7:00–17:00;polojasno;24,4;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 120 m2;Jan Svoboda
-121;15.8.2025;7:00–17:00;zataženo;25,5;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Osazení oken 2.NP, 22 ks;Petr Novotný
-121;2025-08-15;7:00–17:00;zataženo;25,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 40 m2;Petr Novotný
-121;2025-08-15;7:00–17:00;zataženo;25,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 40 m2;Petr Novotný
-122;2025-08-16;6:30–17:00;déšť;20,3;Okna a zateplení fasády;Fasády Malý s.r.o.;5;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2 – omezeno deštěm;Jan Svoboda
-122;2025-08-16;6:30–17:00;déšť;20,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 20 m2;Jan Svoboda
-123;2025-08-18;7:00–17:00;polojasno;15,4;E06;Fasády Malý s.r.o.;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 80 m2;Petr Novotný
-123;2025-08-18;7:00–17:00;polojasno;15,4;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 4.NP, 20 m2;Petr Novotný
-124;2025-08-19;6:30–17:00;jasno;16,6;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;Petr Novotný
-124;2025-08-19;6:30–17:00;jasno;16,6;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 4.NP, 15 m2;Petr Novotný
-125;2025-08-20;6:30–17:00;zataženo;18,7 °C;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 150 m2;Petr Novotný
-125;2025-08-20;6:30–17:00;zataženo;18,7;E07;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 4.NP, 40 m2;Petr Novotný
-126;2025-08-21;7:00–17:00;mrholení;18,7;Okna a zateplení fasády;Fasady Maly sro;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 20 m2;Jan Svoboda
-126;2025-08-21;7:00–17:00;mrholení;18,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 4.NP, 40 m2;Jan Svoboda
-127;2025-08-22;7:00–17:00;zataženo;15,8;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 120 m2;Petr Novotný
-128;2025-08-25;7:00–17:00;zataženo;14,0;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;Petr Novotný
-128;2025-08-25;7:00–17:00;zataženo;14,0;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;Petr Novotný
-129;2025-08-26;7:00–17:00;zataženo;15,0;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;Jan Svoboda
-130;2025-08-27;6:30–17:00;zataženo;18,2;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 80 m2;Petr Novotný
-131;2025-08-28;7:00–17:00;déšť;21,2;Okna a zateplení fasády;Fasády Malý s.r.o.;4;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2 – omezeno deštěm;Jan Svoboda
-132;2025-08-29;6:30–17:00;jasno;19,1;Okna a zateplení fasády;Fasady Maly sro;2;fasádní lešení, stavební výtah;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
+1;2025-03-03;7:00–15:30;zataženo;1,6;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
+2;2025-03-04;7:00–15:30;zataženo;2,4;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 36 m³;Petr Novotný
+3;2025-03-05;7:00–15:30;jasno;3,2;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 18 m³;Jan Svoboda
+4;2025-03-06;7:00–15:30;jasno;4,0;Zařízení staveniště a zemní práce;Zemni prace Kratochvil;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
+5;2025-03-07;7:00–15:30;polojasno;3,9;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
+6;2025-03-10;7:00–15:30;zataženo;6,0 °C;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Jan Svoboda
+7;2025-03-11;7:00–15:30;zataženo;8,2;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Jan Svoboda
+8;2025-03-12;7:00–15:30;mrholení;6,9;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 48 m³;Petr Novotný
+9;2025-03-13;7:00–15:30;sněžení;2,9;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 24 m³ – omezeno deštěm;
+10;2025-03-14;7:00–15:30;mrholení;3,7;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m³;Petr Novotný
+11;2025-03-17;7:00–15:30;mrholení;-0,1;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
+12;2025-03-18;7:00–15:30;jasno;-1,4;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;Petr Novotný
+13;2025-03-19;7:00–15:30;jasno;1,3;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m³;Petr Novotný
+14;2025-03-20;7:00–15:30;zataženo;3,9;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 24 m³;Petr Novotný
+15;2025-03-21;7:00–15:30;jasno;6,4;Zařízení staveniště a zemní práce;Zemní práce Kratochvíl s.r.o.;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;Petr Novotný
+16;2025-03-24;7:00–15:30;zataženo;8,3;Základy a spodní stavba;Betonstav Dvořák;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;Jan Svoboda
+17;2025-03-25;7:00–15:30;mrholení;7,9;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m³;Jan Svoboda
+18;2025-03-26;7:00–15:30;mrholení;5,4;Základy a spodní stavba;Betonstav Dvořák s.r.o.;;autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m³;Jan Svoboda
+19;2025-03-27;7:00–15:30;mrholení;6,9;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m³;Petr Novotný
+20;2025-03-28;7:00–15:30;zataženo;4,3;Základy a spodní stavba;Betonstav Dvořák, s. r. o.;8;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+21;2025-03-31;7:00–15:30;sněžení;5,8;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m³;Jan Svoboda
+22;2025-04-01;7:00–15:30;mrholení;6,0;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 15 m²;Jan Svoboda
+23;2025-04-02;7:00–15:30;zataženo;7,6;E02;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 120 m;Petr Novotný
+24;2025-04-03;7:00–15:30;jasno;7,4;Základy a spodní stavba;Betonstav Dvořák s.r.o.;10;autodomíchávač, čerpadlo betonu;Betonáž základové desky 12 m³;Petr Novotný
+25;2025-04-04;7:00–15:30;jasno;8,5;Základy a spodní stavba;BETONSTAV DVORAK sro;8;autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m³;Petr Novotný
+26;2025-04-07;7:00–15:30;mrholení;2,8;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+27;2025-04-08;7:00–15:30;mrholení;5,9;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 20 m²;Jan Svoboda
+28;2025-04-09;7:00–15:30;zataženo;5,6;Základy a spodní stavba;Betonstav Dvořák;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 40 m²;Jan Svoboda
+29;2025-04-10;7:00–15:30;zataženo;7,3;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+30;11.4.2025;7:00–15:30;zataženo;8,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+31;2025-04-14;7:00–15:30;mrholení;14,2;Základy a spodní stavba;Betonstav Dvořák s.r.o.;8;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 60 m;Jan Svoboda
+32;2025-04-15;7:00–15:30;mrholení;14,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 150 m;Petr Novotný
+33;2025-04-16;7:00–15:30;mrholení;15,3 °C;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 60 m²;Jan Svoboda
+34;17.4.2025;7:00–15:30;zataženo;19,3;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 30 m²;Jan Svoboda
+35;2025-04-22;7:00–15:30;zataženo;12,5;Základy a spodní stavba;BETONSTAV DVORAK sro;9;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+36;2025-04-23;7:00–15:30;mrholení;12,1;Základy a spodní stavba;Betonstav Dvořák s.r.o.;7;autodomíchávač, čerpadlo betonu;Armování základové desky;Petr Novotný
+37;2025-04-24;7:00–15:30;jasno;12,8;Základy a spodní stavba;Betonstav Dvořák;4;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
+38;2025-04-25;7:00–15:30;déšť;9,1;Základy a spodní stavba;Betonstav Dvořák s.r.o.;2;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
+39;2025-04-28;7:00–15:30;jasno;8,5;Základy a spodní stavba;Betonstav Dvořák s.r.o.;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;Jan Svoboda
+40;29.4.2025;7:00–15:30;zataženo;11,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 8 m³;Jan Svoboda
+41;30.4.2025;7:00–15:30;zataženo;13,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 30 m²;Petr Novotný
+42;2025-05-02;7:00–15:30;polojasno;17,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 1.NP, 30 m²;Petr Novotný
+43;2025-05-05;7:00–15:30;zataženo;8,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
+44;2025-05-06;7:00–15:30;zataženo;8,0;E03;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
+45;2025-05-07;7:00–15:30;mrholení;8,2;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;cca 13;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Jan Svoboda
+46;2025-05-09;7:00–15:30;zataženo;6,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 120 m²;Petr Novotný
+47;2025-05-12;7:00–15:30;zataženo;10,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 6 m³;Jan Svoboda
+48;2025-05-13;7:00–15:30;jasno;10,0 °C;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 20 m²;Petr Novotný
+49;14.5.2025;7:00–15:30;zataženo;12,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;Petr Novotný
+50;2025-05-15;7:00–15:30;mrholení;11,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 60 m²;Petr Novotný
+51;2025-05-16;7:00–15:30;déšť;9,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;10;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
+52;2025-05-19;7:00–15:30;zataženo;11,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 15 m²;Petr Novotný
+53;2025-05-20;7:00–15:30;mrholení;14,1;Hrubá stavba 1.–4. NP;BETONSTAV DVORAK sro;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 2.NP, 18 m³;Petr Novotný
+54;2025-05-21;7:00–15:30;déšť;14,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;9;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
+55;2025-05-22;7:00–15:30;mrholení;10,6;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;8;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;Petr Novotný
+56;2025-05-23;7:00–15:30;mrholení;8,1;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 40 m²;Petr Novotný
+57;2025-05-26;7:00–15:30;mrholení;14,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 120 m²;Jan Svoboda
+58;2025-05-27;7:00–15:30;mrholení;13,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP;Jan Svoboda
+59;2025-05-28;7:00–15:30;mrholení;14,5;E03;Betonstav Dvořák s.r.o.;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m³ – omezeno deštěm;Petr Novotný
+60;2025-05-29;7:00–15:30;mrholení;13,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 150 m²;Petr Novotný
+61;2025-05-30;7:00–15:30;mrholení;16,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m³;Jan Svoboda
+62;2025-06-02;7:00–17:00;déšť;18,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;8;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 30 m² – omezeno deštěm;Petr Novotný
+62;2025-06-02;7:00–17:00;déšť;18,4;Hrubé rozvody TZB;INSTALACE BENEŠ;4;;Rozvody vody PPR 1.NP, 120 m;Petr Novotný
+62;2025-06-02;7:00–17:00;déšť;18,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
+63;2025-06-03;6:30–17:00;mrholení;17,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 18 m³;Jan Svoboda
+63;2025-06-03;6:30–17:00;mrholení;17,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Tlaková zkouška rozvodů vody 1.NP;Jan Svoboda
+63;2052-06-03;6:30–17:00;mrholení;17,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 1.NP, 15 ks;Jan Svoboda
+64;2025-06-04;6:30–17:00;jasno;20,2;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 18 m³ – omezeno deštěm;Petr Novotný
+64;2025-06-04;6:30–17:00;jasno;20,2;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 1.NP, 120 m;Petr Novotný
+64;2025-06-04;6:30–17:00;jasno;20,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
+65;2025-06-05;6:30–17:00;mrholení;17,4 °C;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 15 m²;Petr Novotný
+65;2025-06-05;6:30–17:00;mrholení;17,4;Hrubé rozvody TZB;Instalace Benes s.r.o.;6;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
+65;2025-06-05;6:30–17:00;mrholení;17,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Kabelové trasy elektroinstalace 1.NP, 15 m;Petr Novotný
+66;2025-06-06;7:00–17:00;mrholení;17,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 12 m³;Petr Novotný
+66;2025-06-06;7:00–17:00;mrholení;17,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
+66;2025-06-06;7:00–17:00;mrholení;17,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;;;Tlaková zkouška rozvodů vody 1.NP;Petr Novotný
+66;6.6.2025;7:00–17:00;mrholení;17,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 1.NP, 13 ks;Petr Novotný
+66;6.6.2025;7:00–17:00;mrholení;17,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 1.NP, 13 ks;Petr Novotný
+67;2025-06-09;6:30–17:00;zataženo;12,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 30 m²;Petr Novotný
+67;2025-06-09;6:30–17:00;zataženo;12,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody vody PPR 1.NP, 150 m;Petr Novotný
+67;2025-06-09;6:30–17:00;zataženo;12,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
+68;2025-06-10;6:30–17:00;zataženo;13,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 3.NP;Petr Novotný
+68;2025-06-10;6:30–17:00;zataženo;13,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 1.NP, 60 m;Petr Novotný
+68;2025-06-10;6:30–17:00;zataženo;13,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Osazení elektroinstalačních krabic 1.NP, 28 ks;Petr Novotný
+69;2025-06-11;6:30–17:00;mrholení;15,2;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 48 m³;Petr Novotný
+69;2025-06-11;6:30–17:00;mrholení;15,2;E05;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 1.NP, 80 m;Petr Novotný
+69;2025-06-11;6:30–17:00;mrholení;15,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;;;Montáž bytových rozvaděčů 1.NP;Petr Novotný
+70;2025-06-12;7:00–17:00;jasno;13,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 36 m³;Jan Svoboda
+70;2025-06-12;7:00–17:00;jasno;13,5;Hrubé rozvody TZB;Instalace Benes s.r.o.;4;;Rozvody vody PPR 1.NP, 120 m;Jan Svoboda
+70;2025-06-12;7:00–17:00;jasno;13,5;Hrubé rozvody TZB;Elektro Pokorny;6;;Montáž bytových rozvaděčů 1.NP;Jan Svoboda
+71;2025-06-13;7:00–17:00;jasno;16,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;14;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 60 m²;Petr Novotný
+71;2025-06-13;7:00–17:00;jasno;16,7;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody vody PPR 2.NP, 150 m;Petr Novotný
+71;2025-06-13;7:00–17:00;jasno;16,7;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;;;Osazení elektroinstalačních krabic 2.NP, 6 ks;Petr Novotný
+72;2025-06-16;7:00–17:00;déšť;17,2;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;5;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
+72;2025-06-16;7:00–17:00;déšť;17,2 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody kanalizace 2.NP, 40 m;Petr Novotný
+72;2025-06-16;7:00–17:00;déšť;17,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 2.NP, 120 m;Petr Novotný
+73;2025-06-17;7:00–17:00;zataženo;16,7;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 20 m²;Petr Novotný
+73;2025-06-17;7:00–17:00;zataženo;16,7;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody vody PPR 2.NP, 120 m;Petr Novotný
+73;2025-06-17;7:00–17:00;zataženo;16,7;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Osazení elektroinstalačních krabic 2.NP, 27 ks;
+74;2025-06-18;7:00–17:00;zataženo;19,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Petr Novotný
+74;2025-06-18;7:00–17:00;zataženo;19,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 2.NP, 40 m;Petr Novotný
+74;2025-06-18;7:00–17:00;zataženo;19,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;-6;;Montáž bytových rozvaděčů 2.NP;Petr Novotný
+75;19.6.2025;6:30–17:00;zataženo;19,8;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Jan Svoboda
+75;2025-06-19;6:30–17:00;zataženo;19,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 2.NP, 40 m;Jan Svoboda
+75;19.6.2025;6:30–17:00;zataženo;19,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 2.NP, 80 m;Jan Svoboda
+76;2025-06-20;6:30–17:00;jasno;16,8;E03;Betonstav Dvořák s.r.o.;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 6 m³;Petr Novotný
+76;2025-06-20;6:30–17:00;jasno;16,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 2.NP, 150 m;Petr Novotný
+76;2025-06-20;6:30–17:00;jasno;16,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Osazení elektroinstalačních krabic 2.NP, 16 ks;Petr Novotný
+77;2025-06-21;6:30–17:00;zataženo;17,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;12;věžový jeřáb Liebherr;Zdění obvodových stěn 4.NP, 15 m²;Petr Novotný
+77;2025-06-21;6:30–17:00;zataženo;17,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody vody PPR 2.NP, 60 m;Petr Novotný
+77;2025-06-21;6:30–17:00;zataženo;17,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 2.NP, 20 m;Petr Novotný
+78;2025-06-23;7:00–17:00;mrholení;22,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;140;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Petr Novotný
+78;23.6.2025;7:00–17:00;mrholení;22,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 2.NP, 15 m;Petr Novotný
+78;2025-06-23;7:00–17:00;mrholení;22,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Kabelové trasy elektroinstalace 2.NP, 40 m;Petr Novotný
+79;2025-06-24;6:30–17:00;mrholení;19,4;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 18 m³;Jan Svoboda
+79;2025-06-24;6:30–17:00;mrholení;19,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody ústředního topení 2.NP, 15 m;Jan Svoboda
+79;2025-06-24;6:30–17:00;mrholení;19,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Osazení elektroinstalačních krabic 2.NP, 28 ks;Jan Svoboda
+80;2025-06-25;7:00–17:00;mrholení;22,0;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;14;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 40 m²;Petr Novotný
+80;2025-06-25;7:00–17:00;mrholení;22,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody kanalizace 3.NP, 40 m;Petr Novotný
+80;2025-06-25;7:00–17:00;mrholení;22,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 3.NP, 10 ks;Petr Novotný
+81;2025-06-26;7:00–17:00;přeháňky;23,3;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 36 m³;Petr Novotný
+81;2025-06-26;7:00–17:00;přeháňky;23,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;cca 6;;Tlaková zkouška rozvodů vody 3.NP;Petr Novotný
+81;2025-06-26;7:00–17:00;přeháňky;23,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 3.NP, 8 ks;Petr Novotný
+82;2025-06-27;6:30–17:00;mrholení;22,5;Hrubá stavba 1.–4. NP;Betonstav Dvořák, s. r. o.;13;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 15 m²;Jan Svoboda
+82;2025-06-27;6:30–17:00;mrholení;22,5;E05;Instalace Beneš s.r.o.;6;;Rozvody kanalizace 3.NP, 30 m;Jan Svoboda
+82;2025-06-27;6:30–17:00;mrholení;22,5;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;5;;Montáž bytových rozvaděčů 3.NP;Jan Svoboda
+83;30.6.2025;6:30–17:00;jasno;22,9;Hrubá stavba 1.–4. NP;Betonstav Dvořák s.r.o.;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m³;Petr Novotný
+83;2025-06-30;6:30–17:00;jasno;22,9;Hrubé rozvody TZB;INSTALACE BENEŠ;5;;Rozvody kanalizace 3.NP, 30 m;Petr Novotný
+83;30.6.2025;6:30–17:00;jasno;22,9;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 3.NP, 28 ks;Petr Novotný
+84;2025-07-01;6:30–17:00;jasno;21,0;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 60 m²;Petr Novotný
+84;2025-07-01;6:30–17:00;jasno;21,0;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody kanalizace 3.NP, 120 m;Petr Novotný
+84;2025-07-01;6:30–17:00;jasno;21,0;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 3.NP;Petr Novotný
+85;2025-07-02;7:00–17:00;jasno;23,8;E04;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 60 m²;Petr Novotný
+85;2025-07-02;7:00–17:00;jasno;23,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 3.NP, 150 m;Petr Novotný
+85;2025-07-02;7:00–17:00;jasno;23,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 3.NP, 15 m;Petr Novotný
+86;2025-07-03;7:00–17:00;mrholení;23,6;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 150 m²;Petr Novotný
+86;2025-07-03;7:00–17:00;mrholení;23,6 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Rozvody ústředního topení 3.NP, 120 m;Petr Novotný
+86;2025-07-03;7:00–17:00;mrholení;23,6;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 3.NP, 13 ks;Petr Novotný
+87;2025-07-04;6:30–17:00;zataženo;19,4;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m²;Petr Novotný
+87;2025-07-04;6:30–17:00;zataženo;19,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;cca 5;;Rozvody ústředního topení 3.NP, 15 m;Petr Novotný
+87;2025-07-04;6:30–17:00;zataženo;19,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 3.NP;Petr Novotný
+88;5.7.2025;7:00–17:00;zataženo;19,6;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m²;Petr Novotný
+88;5.7.2025;7:00–17:00;zataženo;19,6;Hrubé rozvody TZB;Instalace Beneš s.r.o.;6;;Tlaková zkouška rozvodů vody 3.NP;Petr Novotný
+88;2025-07-05;7:00–17:00;zataženo;19,6;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Kabelové trasy elektroinstalace 3.NP, 80 m;Petr Novotný
+89;2025-07-07;6:30–17:00;mrholení;19,8;E04;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m²;Petr Novotný
+89;2025-07-07;6:30–17:00;mrholení;19,8;Hrubé rozvody TZB;INSTALACE BENEŠ;3;;Rozvody kanalizace 4.NP, 150 m;Petr Novotný
+89;7.7.2025;6:30–17:00;mrholení;19,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Montáž bytových rozvaděčů 4.NP;Petr Novotný
+90;2025-07-08;6:30–17:00;déšť;15,4;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Jan Svoboda
+90;2025-07-08;6:30–17:00;déšť;15,4;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 4.NP, 120 m;Jan Svoboda
+90;8.7.2025;6:30–17:00;déšť;15,4;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Osazení elektroinstalačních krabic 4.NP, 27 ks;Jan Svoboda
+91;2025-07-09;7:00–17:00;mrholení;15,7;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 20 m²;Petr Novotný
+91;2025-07-09;7:00–17:00;mrholení;15,7;Hrubé rozvody TZB;Instalace Beneš s.r.o.;3;;Rozvody ústředního topení 4.NP, 40 m;Petr Novotný
+91;9.7.2025;7:00–17:00;mrholení;15,7;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 4.NP, 9 ks;Petr Novotný
+92;2025-07-10;6:30–17:00;mrholení;17,2;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m²;Petr Novotný
+92;2025-07-10;6:30–17:00;mrholení;17,2;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody ústředního topení 4.NP, 120 m;Petr Novotný
+92;2025-07-10;6:30–17:00;mrholení;17,2;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 4.NP, 120 m;Petr Novotný
+93;2025-07-11;6:30–17:00;mrholení;16,8;Plochá střecha;Střechy Horák s.r.o.;8;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 40 m²;Petr Novotný
+93;2025-07-11;6:30–17:00;mrholení;16,8 °C;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody ústředního topení 4.NP, 150 m;Petr Novotný
+93;2025-07-11;6:30–17:00;mrholení;16,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;6;;Montáž bytových rozvaděčů 4.NP;Petr Novotný
+94;2025-07-14;7:00–17:00;mrholení;19,8;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m²;Petr Novotný
+94;14.7.2025;7:00–17:00;mrholení;19,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Tlaková zkouška rozvodů vody 4.NP;Petr Novotný
+94;2025-07-14;7:00–17:00;mrholení;19,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;3;;Osazení elektroinstalačních krabic 4.NP, 21 ks;Petr Novotný
+95;2025-07-15;7:00–17:00;jasno;19,8;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 60 m – omezeno deštěm;Jan Svoboda
+95;2025-07-15;7:00–17:00;jasno;19,8;Hrubé rozvody TZB;Instalace Beneš s.r.o.;5;;Rozvody kanalizace 4.NP, 150 m;Jan Svoboda
+95;2025-07-15;7:00–17:00;jasno;19,8;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;4;;Kabelové trasy elektroinstalace 4.NP, 80 m;Jan Svoboda
+96;2025-07-16;6:30–17:00;mrholení;17,3;Plochá střecha;Střechy Horák s.r.o.;8;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m²;Petr Novotný
+96;2025-07-16;6:30–17:00;mrholení;17,3;Hrubé rozvody TZB;Instalace Beneš s.r.o.;4;;Rozvody kanalizace 4.NP, 80 m;Petr Novotný
+96;2025-07-16;6:30–17:00;mrholení;17,3;Hrubé rozvody TZB;Elektro Pokorný s.r.o.;cca 5;;Kabelové trasy elektroinstalace 4.NP, 60 m;Petr Novotný
+97;2025-07-17;7:00–17:00;jasno;16,2;Plochá střecha;Střechy Horák s.r.o.;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
+97;17.7.2025;7:00–17:00;jasno;16,2;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 1.NP, 60 m²;Petr Novotný
+98;2025-07-18;6:30–17:00;mrholení;17,7;Plochá střecha;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m²;Petr Novotný
+98;2025-07-18;6:30–17:00;mrholení;17,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 120 m²;Petr Novotný
+99;2025-07-19;7:00–17:00;polojasno;18,0;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m²;Petr Novotný
+99;2025-07-19;7:00–17:00;polojasno;18,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 1.NP, 40 m²;Petr Novotný
+100;21.7.2025;6:30–17:00;jasno;19,7;Plochá střecha;Střechy Horák s.r.o.;4;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
+100;2025-07-21;6:30–17:00;jasno;19,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 60 m²;Petr Novotný
+101;2025-07-22;6:30–17:00;mrholení;18,2;E04;Střechy Horák s.r.o.;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m²;Petr Novotný
+101;2025-07-22;6:30–17:00;mrholení;18,2;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 1.NP, 20 m²;Petr Novotný
+102;2025-07-23;7:00–17:00;mrholení;19,1;Plochá střecha;Střechy Horák s.r.o.;7;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 40 m;
+102;2025-07-23;7:00–17:00;mrholení;19,1;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;Strojní omítky 1.NP, 80 m²;Jan Svoboda
+103;2025-07-24;6:30–17:00;déšť;18,0;Plochá střecha;Střechy Horák s.r.o.;4;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m² – omezeno deštěm;Jan Svoboda
+103;24.7.2025;6:30–17:00;déšť;18,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 40 m²;Jan Svoboda
+104;2025-07-25;6:30–17:00;déšť;19,3;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m² – omezeno deštěm;Petr Novotný
+104;2025-07-25;6:30–17:00;déšť;19,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;Strojní omítky 1.NP, 30 m²;Petr Novotný
+105;26.7.2025;7:00–17:00;mrholení;19,5;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m²;Petr Novotný
+105;2025-07-26;7:00–17:00;mrholení;19,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;Strojní omítky 2.NP, 60 m²;Petr Novotný
+106;2025-07-28;6:30–17:00;déšť;18,3;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m² – omezeno deštěm;Petr Novotný
+106;28.7.2025;6:30–17:00;déšť;18,3;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 2.NP, 15 m²;Petr Novotný
+107;2025-07-29;6:30–17:00;mrholení;17,4;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 20 m²;
+107;2025-07-29;6:30–17:00;mrholení;17,4;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 2.NP, 30 m²;Petr Novotný
+108;2025-07-30;7:00–17:00;mrholení;15,9;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 150 m²;
+108;2025-07-30;7:00–17:00;mrholení;15,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;Strojní omítky 2.NP, 20 m²;Petr Novotný
+109;2025-07-31;7:00–17:00;zataženo;16,7;Okna a zateplení fasády;Fasady Maly sro;9;fasádní lešení, stavební výtah;Osazení oken 1.NP, 16 ks;Petr Novotný
+109;2025-07-31;7:00–17:00;zataženo;16,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 2.NP, 60 m²;Petr Novotný
+110;2025-08-01;6:30–17:00;déšť;17,7;Okna a zateplení fasády;Fasády Malý s.r.o.;4;fasádní lešení, stavební výtah;Osazení oken 1.NP, 19 ks – omezeno deštěm;Petr Novotný
+110;2025-08-01;6:30–17:00;déšť;17,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 80 m²;Petr Novotný
+111;2025-08-02;6:30–17:00;déšť;17,4;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 15 m² – omezeno deštěm;Petr Novotný
+111;2025-08-02;6:30–17:00;déšť;17,4;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 60 m²;Petr Novotný
+112;2025-08-04;7:00–17:00;mrholení;15,9;Okna a zateplení fasády;Fasády Malý s.r.o.;8;fasádní lešení, stavební výtah;Osazení oken 1.NP, 17 ks;Jan Svoboda
+112;2025-08-04;7:00–17:00;mrholení;15,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m²;Jan Svoboda
+113;2025-08-05;6:30–17:00;déšť;17,9;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 15 m² – omezeno deštěm;Petr Novotný
+113;5.8.2025;6:30–17:00;déšť;17,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m²;Petr Novotný
+114;2025-08-06;7:00–17:00;zataženo;15,9;Okna a zateplení fasády;Fasády Malý s.r.o.;7;fasádní lešení, stavební výtah;Osazení oken 2.NP, 8 ks;Jan Svoboda
+114;2025-08-06;7:00–17:00;zataženo;15,9 °C;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 3.NP, 120 m²;Jan Svoboda
+115;2025-08-07;6:30–17:00;zataženo;16,0;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m²;Petr Novotný
+115;2025-08-07;6:30–17:00;zataženo;16,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 3.NP, 20 m²;Petr Novotný
+116;2025-08-08;7:00–17:00;zataženo;21,0 °C;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 17 ks;Petr Novotný
+116;2025-08-08;7:00–17:00;zataženo;21,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m²;Petr Novotný
+117;2025-08-11;6:30–17:00;jasno;17,6;Okna a zateplení fasády;Fasady Maly sro;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 40 m²;Jan Svoboda
+117;2025-08-11;6:30–17:00;jasno;17,6;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m²;Jan Svoboda
+118;12.8.2025;6:30–17:00;jasno;18,5;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m²;Petr Novotný
+118;2025-08-12;6:30–17:00;jasno;18,5;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m²;Petr Novotný
+119;2025-08-13;7:00–17:00;jasno;21,6;Okna a zateplení fasády;Fasady Maly sro;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 60 m²;Petr Novotný
+119;2025-08-13;7:00–17:00;jasno;21,6;E07;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m²;Petr Novotný
+120;2025-08-14;7:00–17:00;polojasno;24,7;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 13 ks;Jan Svoboda
+120;2025-08-14;7:00–17:00;polojasno;24,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 120 m²;Jan Svoboda
+121;15.8.2025;7:00–17:00;zataženo;25,9;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Osazení oken 2.NP, 22 ks;Petr Novotný
+121;2025-08-15;7:00–17:00;zataženo;25,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 40 m²;Petr Novotný
+121;2025-08-15;7:00–17:00;zataženo;25,9;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 40 m²;Petr Novotný
+122;2025-08-16;6:30–17:00;déšť;20,7;Okna a zateplení fasády;Fasády Malý s.r.o.;5;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m² – omezeno deštěm;Jan Svoboda
+122;2025-08-16;6:30–17:00;déšť;20,7;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;6;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 20 m²;Jan Svoboda
+123;2025-08-18;7:00–17:00;polojasno;15,8;E06;Fasády Malý s.r.o.;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 80 m²;Petr Novotný
+123;2025-08-18;7:00–17:00;polojasno;15,8;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;SDK podhledy 4.NP, 20 m²;Petr Novotný
+124;2025-08-19;6:30–17:00;jasno;17,0;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;Petr Novotný
+124;2025-08-19;6:30–17:00;jasno;17,0;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;5;omítací stroj PFT G4;SDK podhledy 4.NP, 15 m²;Petr Novotný
+125;2025-08-20;6:30–17:00;zataženo;19,0 °C;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 150 m²;Petr Novotný
+125;2025-08-20;6:30–17:00;zataženo;19,0;E07;STAVOS Praha s.r.o.;7;omítací stroj PFT G4;SDK podhledy 4.NP, 40 m²;Petr Novotný
+126;2025-08-21;7:00–17:00;mrholení;19,1;Okna a zateplení fasády;Fasady Maly sro;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 20 m²;Jan Svoboda
+126;2025-08-21;7:00–17:00;mrholení;19,1;Vnitřní omítky a SDK;STAVOS Praha s.r.o.;8;omítací stroj PFT G4;Strojní omítky 4.NP, 40 m²;Jan Svoboda
+127;2025-08-22;7:00–17:00;zataženo;16,2;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 120 m²;Petr Novotný
+128;2025-08-25;7:00–17:00;zataženo;14,4;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m²;Petr Novotný
+128;2025-08-25;7:00–17:00;zataženo;14,4;Okna a zateplení fasády;Fasády Malý s.r.o.;;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m²;Petr Novotný
+129;2025-08-26;7:00–17:00;zataženo;15,4;Okna a zateplení fasády;Fasády Malý s.r.o.;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;Jan Svoboda
+130;2025-08-27;6:30–17:00;zataženo;18,5;Okna a zateplení fasády;Fasády Malý s.r.o.;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 80 m²;Petr Novotný
+131;2025-08-28;7:00–17:00;déšť;21,6;Okna a zateplení fasády;Fasády Malý s.r.o.;4;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m² – omezeno deštěm;Jan Svoboda
+132;2025-08-29;6:30–17:00;jasno;19,5;Okna a zateplení fasády;Fasady Maly sro;2;fasádní lešení, stavební výtah;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;Petr Novotný
