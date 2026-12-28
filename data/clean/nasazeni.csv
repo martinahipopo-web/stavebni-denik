@@ -1,0 +1,233 @@
+﻿id_nasazeni;cislo_listu;kod_etapy;id_firmy;pocet_pracovniku;mechanizace;popis_praci;preruseno_pocasim
+N001;1;E01;F10;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;False
+N002;2;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 36 m3;False
+N003;3;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 18 m3;False
+N004;4;E01;F10;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;False
+N005;5;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;False
+N006;6;E01;F10;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;False
+N007;7;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;False
+N008;8;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 48 m3;False
+N009;9;E01;F10;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop rýh pro základové pasy 24 m3 – omezeno deštěm;True
+N010;10;E01;F10;6;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m3;False
+N011;11;E01;F10;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;False
+N012;12;E01;F10;4;rypadlo JCB 3CX, 2× nákladní auto Tatra;Vytyčení stavby, osazení buněk a oplocení staveniště;False
+N013;13;E01;F10;7;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 8 m3;False
+N014;14;E01;F10;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Výkop stavební jámy, odvoz zeminy 24 m3;False
+N015;15;E01;F10;5;rypadlo JCB 3CX, 2× nákladní auto Tatra;Hutnění pláně, zřízení dočasné příjezdové komunikace;False
+N016;16;E02;F05;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;False
+N017;17;E02;F05;8;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m3;False
+N018;18;E02;F05;;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m3;False
+N019;19;E02;F05;7;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 48 m3;False
+N020;20;E02;F05;8;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N021;21;E02;F05;7;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m3;False
+N022;22;E02;F05;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 15 m2;False
+N023;23;E02;F05;7;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 120 m;False
+N024;24;E02;F05;10;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 12 m3;False
+N025;25;E02;F05;8;autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu;Betonáž základové desky 8 m3;False
+N026;26;E02;F05;7;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N027;27;E02;F05;8;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 20 m2;False
+N028;28;E02;F05;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 40 m2;False
+N029;29;E02;F05;9;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N030;30;E02;F05;7;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N031;31;E02;F05;8;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 60 m;False
+N032;32;E02;F05;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 150 m;False
+N033;33;E02;F05;7;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 60 m2;False
+N034;34;E02;F05;9;autodomíchávač, čerpadlo betonu;Hydroizolace spodní stavby 30 m2;False
+N035;35;E02;F05;9;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N036;36;E02;F05;7;autodomíchávač, čerpadlo betonu;Armování základové desky;False
+N037;37;E02;F05;4;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N038;38;E02;F05;2;autodomíchávač, čerpadlo betonu;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N039;39;E02;F05;9;autodomíchávač, čerpadlo betonu;Ležatá kanalizace pod deskou 15 m;False
+N040;40;E03;F05;12;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 8 m3;False
+N041;41;E03;F05;12;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 30 m2;False
+N042;42;E03;F05;13;věžový jeřáb Liebherr;Zdění obvodových stěn 1.NP, 30 m2;False
+N043;43;E03;F05;12;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;False
+N044;44;E03;F05;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;False
+N045;45;E03;F05;13;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;False
+N046;46;E03;F05;13;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 120 m2;False
+N047;47;E03;F05;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 1.NP, 6 m3;False
+N048;48;E03;F05;14;věžový jeřáb Liebherr;Zdění vnitřních příček 1.NP, 20 m2;False
+N049;49;E03;F05;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 1.NP;False
+N050;50;E03;F05;13;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 60 m2;False
+N051;51;E03;F05;10;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;True
+N052;52;E03;F05;13;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 15 m2;False
+N053;53;E03;F05;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 2.NP, 18 m3;False
+N054;54;E03;F05;9;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;True
+N055;55;E03;F05;8;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP – omezeno deštěm;True
+N056;56;E03;F05;14;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 40 m2;False
+N057;57;E03;F05;12;věžový jeřáb Liebherr;Zdění obvodových stěn 2.NP, 120 m2;False
+N058;58;E03;F05;14;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 2.NP;False
+N059;59;E03;F05;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m3 – omezeno deštěm;True
+N060;60;E03;F05;12;věžový jeřáb Liebherr;Zdění vnitřních příček 2.NP, 150 m2;False
+N061;61;E03;F05;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 2.NP, 48 m3;False
+N062;62;E03;F05;8;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 30 m2 – omezeno deštěm;True
+N063;62;E05;F08;4;;Rozvody vody PPR 1.NP, 120 m;False
+N064;62;E05;F06;3;;Montáž bytových rozvaděčů 1.NP;False
+N065;63;E03;F05;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 18 m3;False
+N066;63;E05;F08;3;;Tlaková zkouška rozvodů vody 1.NP;False
+N067;63;E05;F06;6;;Osazení elektroinstalačních krabic 1.NP, 15 ks;False
+N068;64;E03;F05;10;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 18 m3 – omezeno deštěm;True
+N069;64;E05;F08;5;;Rozvody kanalizace 1.NP, 120 m;False
+N070;64;E05;F06;4;;Montáž bytových rozvaděčů 1.NP;False
+N071;65;E03;F05;11;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 15 m2;False
+N072;65;E05;F08;6;;Tlaková zkouška rozvodů vody 1.NP;False
+N073;65;E05;F06;5;;Kabelové trasy elektroinstalace 1.NP, 15 m;False
+N074;66;E03;F05;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 3.NP, 12 m3;False
+N075;66;E05;F08;;;Tlaková zkouška rozvodů vody 1.NP;False
+N076;66;E05;F06;3;;Osazení elektroinstalačních krabic 1.NP, 13 ks;False
+N077;67;E03;F05;12;věžový jeřáb Liebherr;Zdění vnitřních příček 3.NP, 30 m2;False
+N078;67;E05;F08;3;;Rozvody vody PPR 1.NP, 150 m;False
+N079;67;E05;F06;6;;Montáž bytových rozvaděčů 1.NP;False
+N080;68;E03;F05;11;věžový jeřáb Liebherr;Bednění a armování stropní desky nad 3.NP;False
+N081;68;E05;F08;6;;Rozvody kanalizace 1.NP, 60 m;False
+N082;68;E05;F06;4;;Osazení elektroinstalačních krabic 1.NP, 28 ks;False
+N083;69;E03;F05;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 48 m3;False
+N084;69;E05;F08;6;;Rozvody kanalizace 1.NP, 80 m;False
+N085;69;E05;F06;;;Montáž bytových rozvaděčů 1.NP;False
+N086;70;E03;F05;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž stropní desky nad 3.NP, 36 m3;False
+N087;70;E05;F08;4;;Rozvody vody PPR 1.NP, 120 m;False
+N088;70;E05;F06;6;;Montáž bytových rozvaděčů 1.NP;False
+N089;71;E03;F05;14;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 60 m2;False
+N090;71;E05;F08;6;;Rozvody vody PPR 2.NP, 150 m;False
+N091;71;E05;F06;;;Osazení elektroinstalačních krabic 2.NP, 6 ks;False
+N092;72;E03;F05;5;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N093;72;E05;F08;3;;Rozvody kanalizace 2.NP, 40 m;False
+N094;72;E05;F06;6;;Kabelové trasy elektroinstalace 2.NP, 120 m;False
+N095;73;E03;F05;13;věžový jeřáb Liebherr;Zdění obvodových stěn 3.NP, 20 m2;False
+N096;73;E05;F08;4;;Rozvody vody PPR 2.NP, 120 m;False
+N097;73;E05;F06;5;;Osazení elektroinstalačních krabic 2.NP, 27 ks;False
+N098;74;E03;F05;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;False
+N099;74;E05;F08;3;;Rozvody ústředního topení 2.NP, 40 m;False
+N100;74;E05;F06;6;;Montáž bytových rozvaděčů 2.NP;False
+N101;75;E03;F05;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;False
+N102;75;E05;F08;5;;Rozvody kanalizace 2.NP, 40 m;False
+N103;75;E05;F06;4;;Kabelové trasy elektroinstalace 2.NP, 80 m;False
+N104;76;E03;F05;11;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 6 m3;False
+N105;76;E05;F08;6;;Rozvody ústředního topení 2.NP, 150 m;False
+N106;76;E05;F06;4;;Osazení elektroinstalačních krabic 2.NP, 16 ks;False
+N107;77;E03;F05;12;věžový jeřáb Liebherr;Zdění obvodových stěn 4.NP, 15 m2;False
+N108;77;E05;F08;3;;Rozvody vody PPR 2.NP, 60 m;False
+N109;77;E05;F06;6;;Kabelové trasy elektroinstalace 2.NP, 20 m;False
+N110;78;E03;F05;;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;False
+N111;78;E05;F08;3;;Rozvody ústředního topení 2.NP, 15 m;False
+N112;78;E05;F06;5;;Kabelové trasy elektroinstalace 2.NP, 40 m;False
+N113;79;E03;F05;14;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 18 m3;False
+N114;79;E05;F08;4;;Rozvody ústředního topení 2.NP, 15 m;False
+N115;79;E05;F06;5;;Osazení elektroinstalačních krabic 2.NP, 28 ks;False
+N116;80;E03;F05;14;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 40 m2;False
+N117;80;E05;F08;4;;Rozvody kanalizace 3.NP, 40 m;False
+N118;80;E05;F06;3;;Osazení elektroinstalačních krabic 3.NP, 10 ks;False
+N119;81;E03;F05;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 36 m3;False
+N120;81;E05;F08;6;;Tlaková zkouška rozvodů vody 3.NP;False
+N121;81;E05;F06;3;;Osazení elektroinstalačních krabic 3.NP, 8 ks;False
+N122;82;E03;F05;13;věžový jeřáb Liebherr;Zdění vnitřních příček 4.NP, 15 m2;False
+N123;82;E05;F08;6;;Rozvody kanalizace 3.NP, 30 m;False
+N124;82;E05;F06;5;;Montáž bytových rozvaděčů 3.NP;False
+N125;83;E03;F05;13;věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu;Betonáž věnců a sloupů 4.NP, 12 m3;False
+N126;83;E05;F08;5;;Rozvody kanalizace 3.NP, 30 m;False
+N127;83;E05;F06;6;;Osazení elektroinstalačních krabic 3.NP, 28 ks;False
+N128;84;E04;F09;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 60 m2;False
+N129;84;E05;F08;3;;Rozvody kanalizace 3.NP, 120 m;False
+N130;84;E05;F06;6;;Montáž bytových rozvaděčů 3.NP;False
+N131;85;E04;F09;6;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 60 m2;False
+N132;85;E05;F08;6;;Rozvody ústředního topení 3.NP, 150 m;False
+N133;85;E05;F06;4;;Kabelové trasy elektroinstalace 3.NP, 15 m;False
+N134;86;E04;F09;7;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 150 m2;False
+N135;86;E05;F08;6;;Rozvody ústředního topení 3.NP, 120 m;False
+N136;86;E05;F06;6;;Osazení elektroinstalačních krabic 3.NP, 13 ks;False
+N137;87;E04;F09;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;False
+N138;87;E05;F08;5;;Rozvody ústředního topení 3.NP, 15 m;False
+N139;87;E05;F06;6;;Montáž bytových rozvaděčů 3.NP;False
+N140;88;E04;F09;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m2;False
+N141;88;E05;F08;6;;Tlaková zkouška rozvodů vody 3.NP;False
+N142;88;E05;F06;6;;Kabelové trasy elektroinstalace 3.NP, 80 m;False
+N143;89;E04;F09;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m2;False
+N144;89;E05;F08;3;;Rozvody kanalizace 4.NP, 150 m;False
+N145;89;E05;F06;3;;Montáž bytových rozvaděčů 4.NP;False
+N146;90;E04;F09;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N147;90;E05;F08;3;;Rozvody ústředního topení 4.NP, 120 m;False
+N148;90;E05;F06;6;;Osazení elektroinstalačních krabic 4.NP, 27 ks;False
+N149;91;E04;F09;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 20 m2;False
+N150;91;E05;F08;3;;Rozvody ústředního topení 4.NP, 40 m;False
+N151;91;E05;F06;3;;Osazení elektroinstalačních krabic 4.NP, 9 ks;False
+N152;92;E04;F09;7;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m2;False
+N153;92;E05;F08;4;;Rozvody ústředního topení 4.NP, 120 m;False
+N154;92;E05;F06;4;;Kabelové trasy elektroinstalace 4.NP, 120 m;False
+N155;93;E04;F09;8;věžový jeřáb Liebherr;Parozábrana a tepelná izolace střechy 40 m2;False
+N156;93;E05;F08;5;;Rozvody ústředního topení 4.NP, 150 m;False
+N157;93;E05;F06;6;;Montáž bytových rozvaděčů 4.NP;False
+N158;94;E04;F09;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;False
+N159;94;E05;F08;4;;Tlaková zkouška rozvodů vody 4.NP;False
+N160;94;E05;F06;3;;Osazení elektroinstalačních krabic 4.NP, 21 ks;False
+N161;95;E04;F09;3;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 60 m – omezeno deštěm;True
+N162;95;E05;F08;5;;Rozvody kanalizace 4.NP, 150 m;False
+N163;95;E05;F06;4;;Kabelové trasy elektroinstalace 4.NP, 80 m;False
+N164;96;E04;F09;8;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 60 m2;False
+N165;96;E05;F08;4;;Rozvody kanalizace 4.NP, 80 m;False
+N166;96;E05;F06;5;;Kabelové trasy elektroinstalace 4.NP, 60 m;False
+N167;97;E04;F09;3;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N168;97;E07;F02;8;omítací stroj PFT G4;Strojní omítky 1.NP, 60 m2;False
+N169;98;E04;F09;6;věžový jeřáb Liebherr;Spádové vrstvy ploché střechy 30 m2;False
+N170;98;E07;F02;7;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 120 m2;False
+N171;99;E04;F09;7;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;False
+N172;99;E07;F02;8;omítací stroj PFT G4;Strojní omítky 1.NP, 40 m2;False
+N173;100;E04;F09;4;věžový jeřáb Liebherr;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True
+N174;100;E07;F02;8;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 60 m2;False
+N175;101;E04;F09;6;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 120 m2;False
+N176;101;E07;F02;8;omítací stroj PFT G4;SDK podhledy 1.NP, 20 m2;False
+N177;102;E04;F09;7;věžový jeřáb Liebherr;Osazení střešních vpustí, oplechování atik 40 m;False
+N178;102;E07;F02;7;omítací stroj PFT G4;Strojní omítky 1.NP, 80 m2;False
+N179;103;E04;F09;4;věžový jeřáb Liebherr;Pokládka hydroizolační fólie PVC 40 m2 – omezeno deštěm;True
+N180;103;E07;F02;5;omítací stroj PFT G4;SDK předstěny v koupelnách 1.NP, 40 m2;False
+N181;104;E06;F07;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m2 – omezeno deštěm;True
+N182;104;E07;F02;7;omítací stroj PFT G4;Strojní omítky 1.NP, 30 m2;False
+N183;105;E06;F07;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;False
+N184;105;E07;F02;5;omítací stroj PFT G4;Strojní omítky 2.NP, 60 m2;False
+N185;106;E06;F07;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 15 m2 – omezeno deštěm;True
+N186;106;E07;F02;5;omítací stroj PFT G4;SDK podhledy 2.NP, 15 m2;False
+N187;107;E06;F07;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 20 m2;False
+N188;107;E07;F02;5;omítací stroj PFT G4;SDK podhledy 2.NP, 30 m2;False
+N189;108;E06;F07;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 150 m2;False
+N190;108;E07;F02;6;omítací stroj PFT G4;Strojní omítky 2.NP, 20 m2;False
+N191;109;E06;F07;9;fasádní lešení, stavební výtah;Osazení oken 1.NP, 16 ks;False
+N192;109;E07;F02;7;omítací stroj PFT G4;SDK podhledy 2.NP, 60 m2;False
+N193;110;E06;F07;4;fasádní lešení, stavební výtah;Osazení oken 1.NP, 19 ks – omezeno deštěm;True
+N194;110;E07;F02;6;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 80 m2;False
+N195;111;E06;F07;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 15 m2 – omezeno deštěm;True
+N196;111;E07;F02;7;omítací stroj PFT G4;SDK předstěny v koupelnách 2.NP, 60 m2;False
+N197;112;E06;F07;8;fasádní lešení, stavební výtah;Osazení oken 1.NP, 17 ks;False
+N198;112;E07;F02;6;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m2;False
+N199;113;E06;F07;;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 15 m2 – omezeno deštěm;True
+N200;113;E07;F02;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m2;False
+N201;114;E06;F07;7;fasádní lešení, stavební výtah;Osazení oken 2.NP, 8 ks;False
+N202;114;E07;F02;8;omítací stroj PFT G4;SDK podhledy 3.NP, 120 m2;False
+N203;115;E06;F07;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2;False
+N204;115;E07;F02;7;omítací stroj PFT G4;SDK předstěny v koupelnách 3.NP, 20 m2;False
+N205;116;E06;F07;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 17 ks;False
+N206;116;E07;F02;8;omítací stroj PFT G4;Strojní omítky 3.NP, 60 m2;False
+N207;117;E06;F07;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 40 m2;False
+N208;117;E07;F02;7;omítací stroj PFT G4;SDK podhledy 3.NP, 60 m2;False
+N209;118;E06;F07;6;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;False
+N210;118;E07;F02;8;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m2;False
+N211;119;E06;F07;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 60 m2;False
+N212;119;E07;F02;7;omítací stroj PFT G4;SDK podhledy 3.NP, 15 m2;False
+N213;120;E06;F07;9;fasádní lešení, stavební výtah;Osazení oken 2.NP, 13 ks;False
+N214;120;E07;F02;5;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 120 m2;False
+N215;121;E06;F07;6;fasádní lešení, stavební výtah;Osazení oken 2.NP, 22 ks;False
+N216;121;E07;F02;7;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 40 m2;False
+N217;122;E06;F07;5;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2 – omezeno deštěm;True
+N218;122;E07;F02;6;omítací stroj PFT G4;SDK předstěny v koupelnách 4.NP, 20 m2;False
+N219;123;E06;F07;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 80 m2;False
+N220;123;E07;F02;8;omítací stroj PFT G4;SDK podhledy 4.NP, 20 m2;False
+N221;124;E06;F07;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;False
+N222;124;E07;F02;5;omítací stroj PFT G4;SDK podhledy 4.NP, 15 m2;False
+N223;125;E06;F07;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 150 m2;False
+N224;125;E07;F02;7;omítací stroj PFT G4;SDK podhledy 4.NP, 40 m2;False
+N225;126;E06;F07;7;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 20 m2;False
+N226;126;E07;F02;8;omítací stroj PFT G4;Strojní omítky 4.NP, 40 m2;False
+N227;127;E06;F07;9;fasádní lešení, stavební výtah;Kotvení izolantu talířovými hmoždinkami 120 m2;False
+N228;128;E06;F07;;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 80 m2;False
+N229;129;E06;F07;9;fasádní lešení, stavební výtah;Osazení oken 3.NP, 15 ks;False
+N230;130;E06;F07;6;fasádní lešení, stavební výtah;Armovací vrstva fasády 80 m2;False
+N231;131;E06;F07;4;fasádní lešení, stavební výtah;Lepení fasádního polystyrenu 30 m2 – omezeno deštěm;True
+N232;132;E06;F07;2;fasádní lešení, stavební výtah;Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů;True

@@ -1,0 +1,13 @@
+﻿id_osoby;jmeno;role;id_firmy;email;telefon
+O01;Petr Novotný;stavbyvedoucí;F02;novotny@example.cz;+420 600 000 101
+O02;Jan Svoboda;mistr;F02;svoboda@example.cz;+420 600 000 102
+O03;Ing. Eva Veselá;technický dozor stavebníka (TDS);F03;vesela@example.cz;+420 600 000 103
+O04;Ing. arch. Tomáš Lipa;autorský dozor (AD);F04;lipa@example.cz;+420 600 000 104
+O05;Martin Král;koordinátor BOZP;F02;kral@example.cz;+420 600 000 105
+O06;Karel Kratochvíl;vedoucí party;F10;kratochvil@example.cz;+420 600 000 106
+O07;Josef Dvořák;vedoucí party;F05;dvorak@example.cz;+420 600 000 107
+O08;Lukáš Horák;vedoucí party;F09;horak@example.cz;+420 600 000 108
+O09;David Beneš;vedoucí party;F08;benes@example.cz;+420 600 000 109
+O10;Roman Pokorný;vedoucí party;F06;pokorny@example.cz;+420 600 000 110
+O11;Milan Malý;vedoucí party;F07;maly@example.cz;+420 600 000 111
+O12;Jana Marková;zástupce stavebníka;F01;markova@example.cz;+420 600 000 112

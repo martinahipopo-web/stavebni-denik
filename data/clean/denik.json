@@ -1,0 +1,5374 @@
+{
+  "stavba": {
+    "nazev": "Rezidence Lipová",
+    "misto": "Praha",
+    "druh": "bytový dům, 4 NP, 24 bytů",
+    "stavebnik": "F01",
+    "zhotovitel": "F02",
+    "fiktivni_data": true
+  },
+  "firmy": [
+    {
+      "id_firmy": "F01",
+      "firma": "Lipová Development s.r.o.",
+      "ico_firmy": "10433210",
+      "role_firmy": "stavebník"
+    },
+    {
+      "id_firmy": "F02",
+      "firma": "STAVOS Praha s.r.o.",
+      "ico_firmy": "81960018",
+      "role_firmy": "hlavní zhotovitel"
+    },
+    {
+      "id_firmy": "F03",
+      "firma": "Inženýring Veselá s.r.o.",
+      "ico_firmy": "03413161",
+      "role_firmy": "technický dozor stavebníka"
+    },
+    {
+      "id_firmy": "F04",
+      "firma": "Atelier Lipa s.r.o.",
+      "ico_firmy": "47525533",
+      "role_firmy": "projektant / autorský dozor"
+    },
+    {
+      "id_firmy": "F05",
+      "firma": "Betonstav Dvořák s.r.o.",
+      "ico_firmy": "86379402",
+      "role_firmy": "subdodavatel – železobeton a zdění"
+    },
+    {
+      "id_firmy": "F06",
+      "firma": "Elektro Pokorný s.r.o.",
+      "ico_firmy": "40781615",
+      "role_firmy": "subdodavatel – elektro"
+    },
+    {
+      "id_firmy": "F07",
+      "firma": "Fasády Malý s.r.o.",
+      "ico_firmy": "84959312",
+      "role_firmy": "subdodavatel – okna a fasáda"
+    },
+    {
+      "id_firmy": "F08",
+      "firma": "Instalace Beneš s.r.o.",
+      "ico_firmy": "11615591",
+      "role_firmy": "subdodavatel – ZTI a ÚT"
+    },
+    {
+      "id_firmy": "F09",
+      "firma": "Střechy Horák s.r.o.",
+      "ico_firmy": "26542358",
+      "role_firmy": "subdodavatel – střecha"
+    },
+    {
+      "id_firmy": "F10",
+      "firma": "Zemní práce Kratochvíl s.r.o.",
+      "ico_firmy": "33890838",
+      "role_firmy": "subdodavatel – zemní práce"
+    }
+  ],
+  "etapy": [
+    {
+      "kod_etapy": "E01",
+      "nazev_etapy": "Zařízení staveniště a zemní práce",
+      "id_firmy": "F10",
+      "plan_zahajeni": "2025-03-03",
+      "plan_dokonceni": "2025-03-20",
+      "delka_prac_dny": 14,
+      "navazuje_na": ""
+    },
+    {
+      "kod_etapy": "E02",
+      "nazev_etapy": "Základy a spodní stavba",
+      "id_firmy": "F05",
+      "plan_zahajeni": "2025-03-21",
+      "plan_dokonceni": "2025-04-23",
+      "delka_prac_dny": 22,
+      "navazuje_na": "E01"
+    },
+    {
+      "kod_etapy": "E03",
+      "nazev_etapy": "Hrubá stavba 1.–4. NP",
+      "id_firmy": "F05",
+      "plan_zahajeni": "2025-04-24",
+      "plan_dokonceni": "2025-06-20",
+      "delka_prac_dny": 40,
+      "navazuje_na": "E02"
+    },
+    {
+      "kod_etapy": "E04",
+      "nazev_etapy": "Plochá střecha",
+      "id_firmy": "F09",
+      "plan_zahajeni": "2025-06-23",
+      "plan_dokonceni": "2025-07-14",
+      "delka_prac_dny": 16,
+      "navazuje_na": "E03"
+    },
+    {
+      "kod_etapy": "E05",
+      "nazev_etapy": "Hrubé rozvody TZB",
+      "id_firmy": "F08",
+      "plan_zahajeni": "2025-05-26",
+      "plan_dokonceni": "2025-07-11",
+      "delka_prac_dny": 35,
+      "navazuje_na": "E03 (od 50 %)"
+    },
+    {
+      "kod_etapy": "E06",
+      "nazev_etapy": "Okna a zateplení fasády",
+      "id_firmy": "F07",
+      "plan_zahajeni": "2025-07-15",
+      "plan_dokonceni": "2025-08-25",
+      "delka_prac_dny": 30,
+      "navazuje_na": "E04"
+    },
+    {
+      "kod_etapy": "E07",
+      "nazev_etapy": "Vnitřní omítky a SDK",
+      "id_firmy": "F02",
+      "plan_zahajeni": "2025-07-14",
+      "plan_dokonceni": "2025-08-22",
+      "delka_prac_dny": 30,
+      "navazuje_na": "E05"
+    }
+  ],
+  "denni_zaznamy": [
+    {
+      "cislo_listu": 1,
+      "datum": "2025-03-03",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 1.2,
+        "namerene": {
+          "teplota_min_c": -2.0,
+          "teplota_max_c": 8.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 8.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 5,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Vytyčení stavby, osazení buněk a oplocení staveniště",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 2,
+      "datum": "2025-03-04",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 2.0,
+        "namerene": {
+          "teplota_min_c": -1.7,
+          "teplota_max_c": 10.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop stavební jámy, odvoz zeminy 36 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 3,
+      "datum": "2025-03-05",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 2.8,
+        "namerene": {
+          "teplota_min_c": -1.8,
+          "teplota_max_c": 13.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop rýh pro základové pasy 18 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z001",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z002",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola zajištění otvorů ve stropech bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 4,
+      "datum": "2025-03-06",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 3.6,
+        "namerene": {
+          "teplota_min_c": -1.0,
+          "teplota_max_c": 14.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 9.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 5,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Hutnění pláně, zřízení dočasné příjezdové komunikace",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 5,
+      "datum": "2025-03-07",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "polojasno",
+        "teplota_zapsana_c": 3.5,
+        "namerene": {
+          "teplota_min_c": -0.7,
+          "teplota_max_c": 13.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 6.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Hutnění pláně, zřízení dočasné příjezdové komunikace",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 6,
+      "datum": "2025-03-10",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 5.6,
+        "namerene": {
+          "teplota_min_c": 2.0,
+          "teplota_max_c": 14.1,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 5,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Vytyčení stavby, osazení buněk a oplocení staveniště",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 7,
+      "datum": "2025-03-11",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 7.9,
+        "namerene": {
+          "teplota_min_c": 5.4,
+          "teplota_max_c": 13.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 17.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Hutnění pláně, zřízení dočasné příjezdové komunikace",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 8,
+      "datum": "2025-03-12",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 6.5,
+        "namerene": {
+          "teplota_min_c": 3.6,
+          "teplota_max_c": 13.3,
+          "srazky_mm": 0.3,
+          "vitr_max_kmh": 13.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop rýh pro základové pasy 48 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z003",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 9,
+      "datum": "2025-03-13",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": null,
+      "pocasi": {
+        "zapsane": "sněžení",
+        "teplota_zapsana_c": 2.5,
+        "namerene": {
+          "teplota_min_c": 1.6,
+          "teplota_max_c": 4.7,
+          "srazky_mm": 7.8,
+          "vitr_max_kmh": 19.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 4,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop rýh pro základové pasy 24 m3 – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 10,
+      "datum": "2025-03-14",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 3.3,
+        "namerene": {
+          "teplota_min_c": 2.1,
+          "teplota_max_c": 6.2,
+          "srazky_mm": 1.8,
+          "vitr_max_kmh": 10.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 6,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop stavební jámy, odvoz zeminy 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 11,
+      "datum": "2025-03-17",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": -0.5,
+        "namerene": {
+          "teplota_min_c": -2.3,
+          "teplota_max_c": 3.7,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 19.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 7,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Vytyčení stavby, osazení buněk a oplocení staveniště",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z004",
+          "typ": "Kontrola BOZP",
+          "popis": "Upozornění na používání přileb v pracovním prostoru jeřábu",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 12,
+      "datum": "2025-03-18",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": -1.8,
+        "namerene": {
+          "teplota_min_c": -4.8,
+          "teplota_max_c": 5.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 7.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 4,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Vytyčení stavby, osazení buněk a oplocení staveniště",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 13,
+      "datum": "2025-03-19",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 1.0,
+        "namerene": {
+          "teplota_min_c": -2.9,
+          "teplota_max_c": 10.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 7,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop stavební jámy, odvoz zeminy 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z005",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 14,
+      "datum": "2025-03-20",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 3.6,
+        "namerene": {
+          "teplota_min_c": -0.9,
+          "teplota_max_c": 14.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 5,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Výkop stavební jámy, odvoz zeminy 24 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 15,
+      "datum": "2025-03-21",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 6.0,
+        "namerene": {
+          "teplota_min_c": 1.6,
+          "teplota_max_c": 16.2,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E01",
+          "firma": "F10",
+          "pocet_pracovniku": 5,
+          "mechanizace": "rypadlo JCB 3CX, 2× nákladní auto Tatra",
+          "popis_praci": "Hutnění pláně, zřízení dočasné příjezdové komunikace",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 16,
+      "datum": "2025-03-24",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 8.0,
+        "namerene": {
+          "teplota_min_c": 5.2,
+          "teplota_max_c": 14.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 8.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Ležatá kanalizace pod deskou 15 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z006",
+          "typ": "Vada",
+          "popis": "Nedostatečné krytí výztuže základové desky v ose B",
+          "misto": "základová deska",
+          "zapsal": null,
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 17,
+      "datum": "2025-03-25",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 7.5,
+        "namerene": {
+          "teplota_min_c": 4.7,
+          "teplota_max_c": 14.1,
+          "srazky_mm": 1.8,
+          "vitr_max_kmh": 6.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z007",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 18,
+      "datum": "2025-03-26",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 5.2,
+        "namerene": {
+          "teplota_min_c": 3.8,
+          "teplota_max_c": 8.3,
+          "srazky_mm": 2.8,
+          "vitr_max_kmh": 10.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": null,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 48 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z008",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z009",
+          "typ": "neurčeno",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 19,
+      "datum": "2025-03-27",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 6.6,
+        "namerene": {
+          "teplota_min_c": 3.9,
+          "teplota_max_c": 12.8,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 11.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 48 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z010",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 20,
+      "datum": "2025-03-28",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 3.9,
+        "namerene": {
+          "teplota_min_c": 0.2,
+          "teplota_max_c": 12.5,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 7.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 21,
+      "datum": "2025-03-31",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "sněžení",
+        "teplota_zapsana_c": 5.5,
+        "namerene": {
+          "teplota_min_c": 3.8,
+          "teplota_max_c": 9.4,
+          "srazky_mm": 1.5,
+          "vitr_max_kmh": 17.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z011",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 22,
+      "datum": "2025-04-01",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 5.7,
+        "namerene": {
+          "teplota_min_c": 3.3,
+          "teplota_max_c": 11.3,
+          "srazky_mm": 0.6,
+          "vitr_max_kmh": 16.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Hydroizolace spodní stavby 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 23,
+      "datum": "2025-04-02",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 7.2,
+        "namerene": {
+          "teplota_min_c": 3.9,
+          "teplota_max_c": 14.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 17.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Ležatá kanalizace pod deskou 120 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z012",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z013",
+          "typ": "Zápis AD",
+          "popis": "AD upřesňuje kotvení zábradlí lodžií dle detailu D12",
+          "misto": "celá stavba",
+          "zapsal": "O04",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 24,
+      "datum": "2025-04-03",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 7.1,
+        "namerene": {
+          "teplota_min_c": 3.0,
+          "teplota_max_c": 16.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 8.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 10,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 12 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z014",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 25,
+      "datum": "2025-04-04",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 8.1,
+        "namerene": {
+          "teplota_min_c": 4.0,
+          "teplota_max_c": 17.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 5.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "autodomíchávač, čerpadlo betonu, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž základové desky 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z015",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "základová deska",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 26,
+      "datum": "2025-04-07",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 2.4,
+        "namerene": {
+          "teplota_min_c": -0.5,
+          "teplota_max_c": 9.1,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 16.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 27,
+      "datum": "2025-04-08",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 5.5,
+        "namerene": {
+          "teplota_min_c": 3.0,
+          "teplota_max_c": 11.3,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 13.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Hydroizolace spodní stavby 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z016",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola OOPP a lešení bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 28,
+      "datum": "2025-04-09",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 5.2,
+        "namerene": {
+          "teplota_min_c": 2.4,
+          "teplota_max_c": 11.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 10.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Hydroizolace spodní stavby 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z017",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 29,
+      "datum": "2025-04-10",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 6.9,
+        "namerene": {
+          "teplota_min_c": 5.0,
+          "teplota_max_c": 11.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 19.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 30,
+      "datum": "2025-04-11",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 8.1,
+        "namerene": {
+          "teplota_min_c": 4.7,
+          "teplota_max_c": 16.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 21.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 31,
+      "datum": "2025-04-14",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 13.8,
+        "namerene": {
+          "teplota_min_c": 10.5,
+          "teplota_max_c": 21.4,
+          "srazky_mm": 1.8,
+          "vitr_max_kmh": 11.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Ležatá kanalizace pod deskou 60 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 32,
+      "datum": "2025-04-15",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 14.2,
+        "namerene": {
+          "teplota_min_c": 12.0,
+          "teplota_max_c": 19.4,
+          "srazky_mm": 0.3,
+          "vitr_max_kmh": 21.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Ležatá kanalizace pod deskou 150 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 33,
+      "datum": "2025-04-16",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 15.0,
+        "namerene": {
+          "teplota_min_c": 10.8,
+          "teplota_max_c": 24.8,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 18.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Hydroizolace spodní stavby 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z018",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 34,
+      "datum": "2025-04-17",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 18.9,
+        "namerene": {
+          "teplota_min_c": 15.8,
+          "teplota_max_c": 26.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 24.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Hydroizolace spodní stavby 30 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 35,
+      "datum": "2025-04-22",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 12.1,
+        "namerene": {
+          "teplota_min_c": 8.9,
+          "teplota_max_c": 19.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 14.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 36,
+      "datum": "2025-04-23",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 11.7,
+        "namerene": {
+          "teplota_min_c": 7.8,
+          "teplota_max_c": 20.9,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 11.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 7,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Armování základové desky",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z019",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 37,
+      "datum": "2025-04-24",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 12.5,
+        "namerene": {
+          "teplota_min_c": 11.4,
+          "teplota_max_c": 14.9,
+          "srazky_mm": 9.4,
+          "vitr_max_kmh": 11.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 4,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 38,
+      "datum": "2025-04-25",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 8.8,
+        "namerene": {
+          "teplota_min_c": 7.7,
+          "teplota_max_c": 11.4,
+          "srazky_mm": 16.8,
+          "vitr_max_kmh": 14.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 2,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 39,
+      "datum": "2025-04-28",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 8.1,
+        "namerene": {
+          "teplota_min_c": 3.5,
+          "teplota_max_c": 19.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 7.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E02",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Ležatá kanalizace pod deskou 15 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 40,
+      "datum": "2025-04-29",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 11.1,
+        "namerene": {
+          "teplota_min_c": 6.8,
+          "teplota_max_c": 21.2,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 10.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 1.NP, 8 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z020",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "1.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 41,
+      "datum": "2025-04-30",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 13.3,
+        "namerene": {
+          "teplota_min_c": 9.2,
+          "teplota_max_c": 22.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 6.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 1.NP, 30 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z021",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 42,
+      "datum": "2025-05-02",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "polojasno",
+        "teplota_zapsana_c": 17.1,
+        "namerene": {
+          "teplota_min_c": 12.6,
+          "teplota_max_c": 27.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 15.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 1.NP, 30 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 43,
+      "datum": "2025-05-05",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 7.9,
+        "namerene": {
+          "teplota_min_c": 5.6,
+          "teplota_max_c": 13.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 44,
+      "datum": "2025-05-06",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 7.6,
+        "namerene": {
+          "teplota_min_c": 5.0,
+          "teplota_max_c": 13.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 45,
+      "datum": "2025-05-07",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 7.8,
+        "namerene": {
+          "teplota_min_c": 4.5,
+          "teplota_max_c": 15.4,
+          "srazky_mm": 0.3,
+          "vitr_max_kmh": 12.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z022",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 46,
+      "datum": "2025-05-09",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 6.6,
+        "namerene": {
+          "teplota_min_c": 3.0,
+          "teplota_max_c": 14.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 1.NP, 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 47,
+      "datum": "2025-05-12",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 10.3,
+        "namerene": {
+          "teplota_min_c": 6.8,
+          "teplota_max_c": 18.5,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 1.NP, 6 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z023",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "1.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 48,
+      "datum": "2025-05-13",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 9.7,
+        "namerene": {
+          "teplota_min_c": 5.7,
+          "teplota_max_c": 18.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 9.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 1.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z024",
+          "typ": "Vada",
+          "popis": "Chybějící zábradlí na okraji stropní desky (BOZP)",
+          "misto": "1.NP",
+          "zapsal": "O01",
+          "stav": "nepotvrzeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 49,
+      "datum": "2025-05-14",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 12.0,
+        "namerene": {
+          "teplota_min_c": 7.3,
+          "teplota_max_c": 23.1,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 17.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z025",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z026",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola zajištění otvorů ve stropech bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 50,
+      "datum": "2025-05-15",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 10.7,
+        "namerene": {
+          "teplota_min_c": 8.2,
+          "teplota_max_c": 16.4,
+          "srazky_mm": 1.1,
+          "vitr_max_kmh": 23.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 2.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 51,
+      "datum": "2025-05-16",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 9.5,
+        "namerene": {
+          "teplota_min_c": 6.6,
+          "teplota_max_c": 16.2,
+          "srazky_mm": 7.0,
+          "vitr_max_kmh": 23.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 10,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 2.NP – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 52,
+      "datum": "2025-05-19",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 11.1,
+        "namerene": {
+          "teplota_min_c": 9.2,
+          "teplota_max_c": 15.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 20.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 2.NP, 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 53,
+      "datum": "2025-05-20",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 13.8,
+        "namerene": {
+          "teplota_min_c": 11.2,
+          "teplota_max_c": 19.7,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 6.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 2.NP, 18 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z027",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "2.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 54,
+      "datum": "2025-05-21",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 14.1,
+        "namerene": {
+          "teplota_min_c": 10.7,
+          "teplota_max_c": 22.2,
+          "srazky_mm": 3.1,
+          "vitr_max_kmh": 8.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 9,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 2.NP – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z028",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 55,
+      "datum": "2025-05-22",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 10.3,
+        "namerene": {
+          "teplota_min_c": 8.1,
+          "teplota_max_c": 15.3,
+          "srazky_mm": 5.0,
+          "vitr_max_kmh": 15.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 2.NP – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z029",
+          "typ": "Vada",
+          "popis": "Štěrkové hnízdo ve stropní desce",
+          "misto": "strop nad 2.NP",
+          "zapsal": "O03",
+          "stav": "nepotvrzeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 56,
+      "datum": "2025-05-23",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 7.7,
+        "namerene": {
+          "teplota_min_c": 4.1,
+          "teplota_max_c": 16.1,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 14.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 2.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 57,
+      "datum": "2025-05-26",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 13.9,
+        "namerene": {
+          "teplota_min_c": 11.6,
+          "teplota_max_c": 19.4,
+          "srazky_mm": 1.4,
+          "vitr_max_kmh": 14.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 2.NP, 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 58,
+      "datum": "2025-05-27",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 13.5,
+        "namerene": {
+          "teplota_min_c": 10.8,
+          "teplota_max_c": 19.8,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 13.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 2.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 59,
+      "datum": "2025-05-28",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 14.1,
+        "namerene": {
+          "teplota_min_c": 12.5,
+          "teplota_max_c": 17.8,
+          "srazky_mm": 4.0,
+          "vitr_max_kmh": 18.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 10,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 2.NP, 48 m3 – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z030",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "2.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z031",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 60,
+      "datum": "2025-05-29",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 13.6,
+        "namerene": {
+          "teplota_min_c": 11.5,
+          "teplota_max_c": 18.5,
+          "srazky_mm": 2.0,
+          "vitr_max_kmh": 19.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 2.NP, 150 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 61,
+      "datum": "2025-05-30",
+      "pracovni_doba": "7:00–15:30",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 16.4,
+        "namerene": {
+          "teplota_min_c": 12.6,
+          "teplota_max_c": 25.4,
+          "srazky_mm": 0.9,
+          "vitr_max_kmh": 13.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 2.NP, 48 m3",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z032",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "2.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z033",
+          "typ": "Vada",
+          "popis": "Chybějící prostup pro VZT dle projektu",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 62,
+      "datum": "2025-06-02",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 18.0,
+        "namerene": {
+          "teplota_min_c": 15.1,
+          "teplota_max_c": 24.8,
+          "srazky_mm": 3.9,
+          "vitr_max_kmh": 12.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 8,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 3.NP, 30 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 1.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 63,
+      "datum": "2025-06-03",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 17.4,
+        "namerene": {
+          "teplota_min_c": 14.9,
+          "teplota_max_c": 23.1,
+          "srazky_mm": 0.4,
+          "vitr_max_kmh": 10.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 3.NP, 18 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 1.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 1.NP, 15 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z034",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 64,
+      "datum": "2025-06-04",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 19.8,
+        "namerene": {
+          "teplota_min_c": 16.0,
+          "teplota_max_c": 28.8,
+          "srazky_mm": 7.4,
+          "vitr_max_kmh": 12.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 10,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 3.NP, 18 m3 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 1.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z035",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z036",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 65,
+      "datum": "2025-06-05",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 17.0,
+        "namerene": {
+          "teplota_min_c": 15.4,
+          "teplota_max_c": 20.7,
+          "srazky_mm": 2.7,
+          "vitr_max_kmh": 17.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 3.NP, 15 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 1.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 1.NP, 15 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 66,
+      "datum": "2025-06-06",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 16.9,
+        "namerene": {
+          "teplota_min_c": 13.8,
+          "teplota_max_c": 24.3,
+          "srazky_mm": 0.6,
+          "vitr_max_kmh": 25.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 3.NP, 12 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": null,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 1.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 1.NP, 13 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z037",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 67,
+      "datum": "2025-06-09",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 12.1,
+        "namerene": {
+          "teplota_min_c": 9.7,
+          "teplota_max_c": 17.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 3.NP, 30 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 1.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 68,
+      "datum": "2025-06-10",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 13.4,
+        "namerene": {
+          "teplota_min_c": 9.2,
+          "teplota_max_c": 23.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Bednění a armování stropní desky nad 3.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 1.NP, 60 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 1.NP, 28 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 69,
+      "datum": "2025-06-11",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 14.8,
+        "namerene": {
+          "teplota_min_c": 12.3,
+          "teplota_max_c": 20.6,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 14.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 3.NP, 48 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 1.NP, 80 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": null,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z038",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z039",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 70,
+      "datum": "2025-06-12",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 13.2,
+        "namerene": {
+          "teplota_min_c": 8.9,
+          "teplota_max_c": 23.1,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž stropní desky nad 3.NP, 36 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 1.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 1.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z040",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "3.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 71,
+      "datum": "2025-06-13",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 16.4,
+        "namerene": {
+          "teplota_min_c": 12.4,
+          "teplota_max_c": 25.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 3.NP, 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 2.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": null,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 2.NP, 6 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 72,
+      "datum": "2025-06-16",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 16.9,
+        "namerene": {
+          "teplota_min_c": 15.1,
+          "teplota_max_c": 21.0,
+          "srazky_mm": 11.6,
+          "vitr_max_kmh": 17.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 5,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 2.NP, 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 2.NP, 120 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 73,
+      "datum": "2025-06-17",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 16.3,
+        "namerene": {
+          "teplota_min_c": 12.3,
+          "teplota_max_c": 25.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 3.NP, 20 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 2.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 2.NP, 27 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 74,
+      "datum": "2025-06-18",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 18.6,
+        "namerene": {
+          "teplota_min_c": 13.8,
+          "teplota_max_c": 29.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 12 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 2.NP, 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 2.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z041",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z042",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 75,
+      "datum": "2025-06-19",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 19.4,
+        "namerene": {
+          "teplota_min_c": 16.5,
+          "teplota_max_c": 26.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 18.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 12 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 2.NP, 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 2.NP, 80 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z043",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z044",
+          "typ": "Vada",
+          "popis": "Odchylka svislosti obvodové stěny v ose 3 větší než 10 mm",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 76,
+      "datum": "2025-06-20",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 16.4,
+        "namerene": {
+          "teplota_min_c": 13.2,
+          "teplota_max_c": 23.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 11,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 6 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 2.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 2.NP, 16 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z045",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 77,
+      "datum": "2025-06-21",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 16.6,
+        "namerene": {
+          "teplota_min_c": 12.1,
+          "teplota_max_c": 27.1,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 5.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 12,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění obvodových stěn 4.NP, 15 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody vody PPR 2.NP, 60 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 2.NP, 20 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 78,
+      "datum": "2025-06-23",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 21.9,
+        "namerene": {
+          "teplota_min_c": 18.1,
+          "teplota_max_c": 30.9,
+          "srazky_mm": 1.1,
+          "vitr_max_kmh": 22.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": null,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 12 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 2.NP, 15 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 2.NP, 40 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z046",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 79,
+      "datum": "2025-06-24",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 19.1,
+        "namerene": {
+          "teplota_min_c": 15.4,
+          "teplota_max_c": 27.8,
+          "srazky_mm": 0.4,
+          "vitr_max_kmh": 20.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 18 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 2.NP, 15 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 2.NP, 28 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z047",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 80,
+      "datum": "2025-06-25",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 21.6,
+        "namerene": {
+          "teplota_min_c": 17.7,
+          "teplota_max_c": 30.8,
+          "srazky_mm": 0.7,
+          "vitr_max_kmh": 24.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 14,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 4.NP, 40 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 3.NP, 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 3.NP, 10 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z048",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z049",
+          "typ": "Kontrola BOZP",
+          "popis": "Upozornění na používání přileb v pracovním prostoru jeřábu",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 81,
+      "datum": "2025-06-26",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "přeháňky",
+        "teplota_zapsana_c": 23.0,
+        "namerene": {
+          "teplota_min_c": 18.2,
+          "teplota_max_c": 34.1,
+          "srazky_mm": 2.6,
+          "vitr_max_kmh": 22.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 36 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 3.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 3.NP, 8 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z050",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 82,
+      "datum": "2025-06-27",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 22.1,
+        "namerene": {
+          "teplota_min_c": 18.9,
+          "teplota_max_c": 29.7,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 20.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Zdění vnitřních příček 4.NP, 15 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 3.NP, 30 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 3.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 83,
+      "datum": "2025-06-30",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 22.5,
+        "namerene": {
+          "teplota_min_c": 19.7,
+          "teplota_max_c": 29.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E03",
+          "firma": "F05",
+          "pocet_pracovniku": 13,
+          "mechanizace": "věžový jeřáb Liebherr, autodomíchávač, čerpadlo betonu",
+          "popis_praci": "Betonáž věnců a sloupů 4.NP, 12 m3",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 3.NP, 30 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 3.NP, 28 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z051",
+          "typ": "Kontrola TDS",
+          "popis": "Převzata výztuž před betonáží, bez připomínek",
+          "misto": "4.NP",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 84,
+      "datum": "2025-07-01",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 20.7,
+        "namerene": {
+          "teplota_min_c": 15.7,
+          "teplota_max_c": 32.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 3.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 3.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z052",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola zajištění otvorů ve stropech bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 85,
+      "datum": "2025-07-02",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 23.4,
+        "namerene": {
+          "teplota_min_c": 18.2,
+          "teplota_max_c": 35.5,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 14.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 6,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Parozábrana a tepelná izolace střechy 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 3.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 3.NP, 15 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z053",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z054",
+          "typ": "Vada",
+          "popis": "Kabelová trasa vedena mimo instalační zónu",
+          "misto": "3.NP, byt 5",
+          "zapsal": "O03",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 86,
+      "datum": "2025-07-03",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 23.2,
+        "namerene": {
+          "teplota_min_c": 20.4,
+          "teplota_max_c": 29.8,
+          "srazky_mm": 1.6,
+          "vitr_max_kmh": 18.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Parozábrana a tepelná izolace střechy 150 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 3.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 3.NP, 13 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 87,
+      "datum": "2025-07-04",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 19.1,
+        "namerene": {
+          "teplota_min_c": 15.8,
+          "teplota_max_c": 26.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 18.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 120 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 3.NP, 15 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 3.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 88,
+      "datum": "2025-07-05",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 19.2,
+        "namerene": {
+          "teplota_min_c": 14.7,
+          "teplota_max_c": 29.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 14.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 6,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 40 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 3.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 3.NP, 80 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 89,
+      "datum": "2025-07-07",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 19.5,
+        "namerene": {
+          "teplota_min_c": 17.6,
+          "teplota_max_c": 23.8,
+          "srazky_mm": 1.2,
+          "vitr_max_kmh": 13.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Spádové vrstvy ploché střechy 30 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 4.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 4.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 90,
+      "datum": "2025-07-08",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 15.0,
+        "namerene": {
+          "teplota_min_c": 13.7,
+          "teplota_max_c": 18.2,
+          "srazky_mm": 9.7,
+          "vitr_max_kmh": 15.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 3,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 4.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 4.NP, 27 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 91,
+      "datum": "2025-07-09",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 15.4,
+        "namerene": {
+          "teplota_min_c": 13.2,
+          "teplota_max_c": 20.4,
+          "srazky_mm": 1.1,
+          "vitr_max_kmh": 20.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 6,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Spádové vrstvy ploché střechy 20 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 4.NP, 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 4.NP, 9 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z055",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 92,
+      "datum": "2025-07-10",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 16.8,
+        "namerene": {
+          "teplota_min_c": 14.5,
+          "teplota_max_c": 22.2,
+          "srazky_mm": 0.3,
+          "vitr_max_kmh": 16.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Spádové vrstvy ploché střechy 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 4.NP, 120 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 4.NP, 120 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 93,
+      "datum": "2025-07-11",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 16.4,
+        "namerene": {
+          "teplota_min_c": 13.8,
+          "teplota_max_c": 22.5,
+          "srazky_mm": 2.5,
+          "vitr_max_kmh": 14.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 8,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Parozábrana a tepelná izolace střechy 40 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody ústředního topení 4.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 6,
+          "mechanizace": "",
+          "popis_praci": "Montáž bytových rozvaděčů 4.NP",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 94,
+      "datum": "2025-07-14",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 19.4,
+        "namerene": {
+          "teplota_min_c": 15.1,
+          "teplota_max_c": 29.4,
+          "srazky_mm": 0.6,
+          "vitr_max_kmh": 17.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 120 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Tlaková zkouška rozvodů vody 4.NP",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 3,
+          "mechanizace": "",
+          "popis_praci": "Osazení elektroinstalačních krabic 4.NP, 21 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 95,
+      "datum": "2025-07-15",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 19.5,
+        "namerene": {
+          "teplota_min_c": 16.4,
+          "teplota_max_c": 26.8,
+          "srazky_mm": 6.9,
+          "vitr_max_kmh": 15.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 3,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Osazení střešních vpustí, oplechování atik 60 m – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 4.NP, 150 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 4.NP, 80 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 96,
+      "datum": "2025-07-16",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 16.9,
+        "namerene": {
+          "teplota_min_c": 14.3,
+          "teplota_max_c": 23.0,
+          "srazky_mm": 1.2,
+          "vitr_max_kmh": 17.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 8,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Spádové vrstvy ploché střechy 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F08",
+          "pocet_pracovniku": 4,
+          "mechanizace": "",
+          "popis_praci": "Rozvody kanalizace 4.NP, 80 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E05",
+          "firma": "F06",
+          "pocet_pracovniku": 5,
+          "mechanizace": "",
+          "popis_praci": "Kabelové trasy elektroinstalace 4.NP, 60 m",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z056",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 97,
+      "datum": "2025-07-17",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 15.9,
+        "namerene": {
+          "teplota_min_c": 13.1,
+          "teplota_max_c": 22.5,
+          "srazky_mm": 9.6,
+          "vitr_max_kmh": 16.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 3,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 1.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 98,
+      "datum": "2025-07-18",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 17.3,
+        "namerene": {
+          "teplota_min_c": 15.1,
+          "teplota_max_c": 22.4,
+          "srazky_mm": 2.6,
+          "vitr_max_kmh": 14.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 6,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Spádové vrstvy ploché střechy 30 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 1.NP, 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 99,
+      "datum": "2025-07-19",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "polojasno",
+        "teplota_zapsana_c": 17.7,
+        "namerene": {
+          "teplota_min_c": 14.1,
+          "teplota_max_c": 26.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 5.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 120 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 1.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z057",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola zajištění otvorů ve stropech bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 100,
+      "datum": "2025-07-21",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 19.4,
+        "namerene": {
+          "teplota_min_c": 16.1,
+          "teplota_max_c": 27.1,
+          "srazky_mm": 10.9,
+          "vitr_max_kmh": 19.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 4,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 1.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z058",
+          "typ": "Vada",
+          "popis": "Netěsnost oplechování atiky – severní strana",
+          "misto": "střecha",
+          "zapsal": "O03",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 101,
+      "datum": "2025-07-22",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 17.8,
+        "namerene": {
+          "teplota_min_c": 15.6,
+          "teplota_max_c": 23.0,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 23.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 6,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 120 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 1.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 102,
+      "datum": "2025-07-23",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 18.7,
+        "namerene": {
+          "teplota_min_c": 16.0,
+          "teplota_max_c": 24.9,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 19.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 7,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Osazení střešních vpustí, oplechování atik 40 m",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 1.NP, 80 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z059",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z060",
+          "typ": "Kontrola BOZP",
+          "popis": "Upozornění na používání přileb v pracovním prostoru jeřábu",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        },
+        {
+          "id": "Z061",
+          "typ": "Vada",
+          "popis": "Trhliny v omítce u rohu okna",
+          "misto": "1.NP, byt 4",
+          "zapsal": "O01",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 103,
+      "datum": "2025-07-24",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 17.7,
+        "namerene": {
+          "teplota_min_c": 14.2,
+          "teplota_max_c": 25.8,
+          "srazky_mm": 3.2,
+          "vitr_max_kmh": 9.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E04",
+          "firma": "F09",
+          "pocet_pracovniku": 4,
+          "mechanizace": "věžový jeřáb Liebherr",
+          "popis_praci": "Pokládka hydroizolační fólie PVC 40 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 1.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 104,
+      "datum": "2025-07-25",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 19.0,
+        "namerene": {
+          "teplota_min_c": 15.8,
+          "teplota_max_c": 26.4,
+          "srazky_mm": 3.5,
+          "vitr_max_kmh": 9.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 15 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 1.NP, 30 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 105,
+      "datum": "2025-07-26",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 19.2,
+        "namerene": {
+          "teplota_min_c": 16.8,
+          "teplota_max_c": 24.8,
+          "srazky_mm": 2.2,
+          "vitr_max_kmh": 13.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 80 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 2.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z062",
+          "typ": "Vada",
+          "popis": "Poškozený rám okna při montáži",
+          "misto": "1.NP, byt 3",
+          "zapsal": "O03",
+          "stav": "odstraněno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 106,
+      "datum": "2025-07-28",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 17.9,
+        "namerene": {
+          "teplota_min_c": 15.6,
+          "teplota_max_c": 23.2,
+          "srazky_mm": 3.9,
+          "vitr_max_kmh": 18.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 15 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 2.NP, 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 107,
+      "datum": "2025-07-29",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 17.1,
+        "namerene": {
+          "teplota_min_c": 14.8,
+          "teplota_max_c": 22.4,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 15.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Armovací vrstva fasády 20 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 2.NP, 30 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 108,
+      "datum": "2025-07-30",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 15.5,
+        "namerene": {
+          "teplota_min_c": 13.0,
+          "teplota_max_c": 21.4,
+          "srazky_mm": 1.8,
+          "vitr_max_kmh": 17.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 150 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 6,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 2.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z063",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 109,
+      "datum": "2025-07-31",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 16.3,
+        "namerene": {
+          "teplota_min_c": 13.5,
+          "teplota_max_c": 22.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 15.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 1.NP, 16 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 2.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 110,
+      "datum": "2025-08-01",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 17.3,
+        "namerene": {
+          "teplota_min_c": 15.0,
+          "teplota_max_c": 22.6,
+          "srazky_mm": 4.8,
+          "vitr_max_kmh": 18.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 4,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 1.NP, 19 ks – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 6,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 2.NP, 80 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 111,
+      "datum": "2025-08-02",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 17.1,
+        "namerene": {
+          "teplota_min_c": 13.9,
+          "teplota_max_c": 24.6,
+          "srazky_mm": 7.5,
+          "vitr_max_kmh": 10.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Armovací vrstva fasády 15 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 2.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 112,
+      "datum": "2025-08-04",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 15.5,
+        "namerene": {
+          "teplota_min_c": 13.8,
+          "teplota_max_c": 19.6,
+          "srazky_mm": 0.1,
+          "vitr_max_kmh": 18.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 8,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 1.NP, 17 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 6,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 3.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 113,
+      "datum": "2025-08-05",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 17.6,
+        "namerene": {
+          "teplota_min_c": 13.6,
+          "teplota_max_c": 27.0,
+          "srazky_mm": 3.3,
+          "vitr_max_kmh": 16.4,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": null,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 15 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 3.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 114,
+      "datum": "2025-08-06",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 15.5,
+        "namerene": {
+          "teplota_min_c": 12.9,
+          "teplota_max_c": 21.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 7,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 2.NP, 8 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 3.NP, 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z064",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 115,
+      "datum": "2025-08-07",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 15.6,
+        "namerene": {
+          "teplota_min_c": 10.8,
+          "teplota_max_c": 26.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 30 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 3.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 116,
+      "datum": "2025-08-08",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 20.7,
+        "namerene": {
+          "teplota_min_c": 16.1,
+          "teplota_max_c": 31.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 2.NP, 17 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 3.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 117,
+      "datum": "2025-08-11",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 17.1,
+        "namerene": {
+          "teplota_min_c": 13.1,
+          "teplota_max_c": 26.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 9.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 7,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 40 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 3.NP, 60 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 118,
+      "datum": "2025-08-12",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 18.2,
+        "namerene": {
+          "teplota_min_c": 13.1,
+          "teplota_max_c": 30.0,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 11.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 80 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 3.NP, 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z065",
+          "typ": "Kontrola BOZP",
+          "popis": "Kontrola OOPP a lešení bez závad",
+          "misto": "staveniště",
+          "zapsal": "O05",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 119,
+      "datum": "2025-08-13",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 21.1,
+        "namerene": {
+          "teplota_min_c": 15.9,
+          "teplota_max_c": 33.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Armovací vrstva fasády 60 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 3.NP, 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z066",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 120,
+      "datum": "2025-08-14",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "polojasno",
+        "teplota_zapsana_c": 24.4,
+        "namerene": {
+          "teplota_min_c": 19.6,
+          "teplota_max_c": 35.6,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 2.NP, 13 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 4.NP, 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 121,
+      "datum": "2025-08-15",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 25.5,
+        "namerene": {
+          "teplota_min_c": 20.9,
+          "teplota_max_c": 36.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 16.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 2.NP, 22 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 4.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 122,
+      "datum": "2025-08-16",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 20.3,
+        "namerene": {
+          "teplota_min_c": 17.9,
+          "teplota_max_c": 25.8,
+          "srazky_mm": 6.8,
+          "vitr_max_kmh": 14.8,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 5,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 30 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 6,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK předstěny v koupelnách 4.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 123,
+      "datum": "2025-08-18",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "polojasno",
+        "teplota_zapsana_c": 15.4,
+        "namerene": {
+          "teplota_min_c": 11.4,
+          "teplota_max_c": 24.8,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 12.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 7,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 80 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 4.NP, 20 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 124,
+      "datum": "2025-08-19",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 16.6,
+        "namerene": {
+          "teplota_min_c": 12.3,
+          "teplota_max_c": 26.7,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 9.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 3.NP, 15 ks",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 5,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 4.NP, 15 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 125,
+      "datum": "2025-08-20",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 18.7,
+        "namerene": {
+          "teplota_min_c": 14.3,
+          "teplota_max_c": 28.9,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 15.5,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Armovací vrstva fasády 150 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 7,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "SDK podhledy 4.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z067",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 126,
+      "datum": "2025-08-21",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "mrholení",
+        "teplota_zapsana_c": 18.7,
+        "namerene": {
+          "teplota_min_c": 15.7,
+          "teplota_max_c": 25.7,
+          "srazky_mm": 0.2,
+          "vitr_max_kmh": 15.0,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 7,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 20 m2",
+          "preruseno_pocasim": false
+        },
+        {
+          "etapa": "E07",
+          "firma": "F02",
+          "pocet_pracovniku": 8,
+          "mechanizace": "omítací stroj PFT G4",
+          "popis_praci": "Strojní omítky 4.NP, 40 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 127,
+      "datum": "2025-08-22",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 15.8,
+        "namerene": {
+          "teplota_min_c": 13.4,
+          "teplota_max_c": 21.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 17.3,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Kotvení izolantu talířovými hmoždinkami 120 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z068",
+          "typ": "Vada",
+          "popis": "Nedodržen přesah fasádních desek u nároží",
+          "misto": "jižní fasáda",
+          "zapsal": "O03",
+          "stav": "otevřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 128,
+      "datum": "2025-08-25",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 14.0,
+        "namerene": {
+          "teplota_min_c": 10.0,
+          "teplota_max_c": 23.4,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 10.7,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": null,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 80 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 129,
+      "datum": "2025-08-26",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 15.0,
+        "namerene": {
+          "teplota_min_c": 10.2,
+          "teplota_max_c": 26.3,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 7.9,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 9,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Osazení oken 3.NP, 15 ks",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 130,
+      "datum": "2025-08-27",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "zataženo",
+        "teplota_zapsana_c": 18.2,
+        "namerene": {
+          "teplota_min_c": 14.4,
+          "teplota_max_c": 27.1,
+          "srazky_mm": 0.0,
+          "vitr_max_kmh": 13.2,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 6,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Armovací vrstva fasády 80 m2",
+          "preruseno_pocasim": false
+        }
+      ],
+      "zapisy": [
+        {
+          "id": "Z069",
+          "typ": "Kontrolní den",
+          "popis": "Kontrolní den – postup prací odpovídá harmonogramu",
+          "misto": "celá stavba",
+          "zapsal": "O03",
+          "stav": "uzavřeno"
+        }
+      ]
+    },
+    {
+      "cislo_listu": 131,
+      "datum": "2025-08-28",
+      "pracovni_doba": "7:00–17:00",
+      "zapsal": "O02",
+      "pocasi": {
+        "zapsane": "déšť",
+        "teplota_zapsana_c": 21.2,
+        "namerene": {
+          "teplota_min_c": 16.7,
+          "teplota_max_c": 31.7,
+          "srazky_mm": 3.6,
+          "vitr_max_kmh": 13.6,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": false
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 4,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Lepení fasádního polystyrenu 30 m2 – omezeno deštěm",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    },
+    {
+      "cislo_listu": 132,
+      "datum": "2025-08-29",
+      "pracovni_doba": "6:30–17:00",
+      "zapsal": "O01",
+      "pocasi": {
+        "zapsane": "jasno",
+        "teplota_zapsana_c": 19.1,
+        "namerene": {
+          "teplota_min_c": 17.3,
+          "teplota_max_c": 23.4,
+          "srazky_mm": 17.9,
+          "vitr_max_kmh": 12.1,
+          "zdroj": "Open-Meteo"
+        },
+        "nesouhlasi": true
+      },
+      "nasazeni": [
+        {
+          "etapa": "E06",
+          "firma": "F07",
+          "pocet_pracovniku": 2,
+          "mechanizace": "fasádní lešení, stavební výtah",
+          "popis_praci": "Práce přerušeny z důvodu silného deště, úklid staveniště a údržba strojů",
+          "preruseno_pocasim": true
+        }
+      ],
+      "zapisy": []
+    }
+  ]
+}

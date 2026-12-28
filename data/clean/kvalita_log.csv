@@ -1,0 +1,126 @@
+﻿soubor;radek;kontrola;puvodni_hodnota;nova_hodnota;akce
+denni_zaznamy.csv;77;K1 duplicitní řádek;list 66;;řádek odstraněn
+denni_zaznamy.csv;79;K1 duplicitní řádek;list 66;;řádek odstraněn
+denni_zaznamy.csv;220;K1 duplicitní řádek;list 121;;řádek odstraněn
+denni_zaznamy.csv;233;K1 duplicitní řádek;list 128;;řádek odstraněn
+denni_zaznamy.csv;31;K2 jiný formát data;11.4.2025;2025-04-11;převedeno na ISO 8601
+denni_zaznamy.csv;35;K2 jiný formát data;17.4.2025;2025-04-17;převedeno na ISO 8601
+denni_zaznamy.csv;41;K2 jiný formát data;29.4.2025;2025-04-29;převedeno na ISO 8601
+denni_zaznamy.csv;42;K2 jiný formát data;30.4.2025;2025-04-30;převedeno na ISO 8601
+denni_zaznamy.csv;50;K2 jiný formát data;14.5.2025;2025-05-14;převedeno na ISO 8601
+denni_zaznamy.csv;78;K2 jiný formát data;6.6.2025;2025-06-06;převedeno na ISO 8601
+denni_zaznamy.csv;104;K2 jiný formát data;19.6.2025;2025-06-19;převedeno na ISO 8601
+denni_zaznamy.csv;106;K2 jiný formát data;19.6.2025;2025-06-19;převedeno na ISO 8601
+denni_zaznamy.csv;114;K2 jiný formát data;23.6.2025;2025-06-23;převedeno na ISO 8601
+denni_zaznamy.csv;128;K2 jiný formát data;30.6.2025;2025-06-30;převedeno na ISO 8601
+denni_zaznamy.csv;130;K2 jiný formát data;30.6.2025;2025-06-30;převedeno na ISO 8601
+denni_zaznamy.csv;143;K2 jiný formát data;5.7.2025;2025-07-05;převedeno na ISO 8601
+denni_zaznamy.csv;144;K2 jiný formát data;5.7.2025;2025-07-05;převedeno na ISO 8601
+denni_zaznamy.csv;148;K2 jiný formát data;7.7.2025;2025-07-07;převedeno na ISO 8601
+denni_zaznamy.csv;151;K2 jiný formát data;8.7.2025;2025-07-08;převedeno na ISO 8601
+denni_zaznamy.csv;154;K2 jiný formát data;9.7.2025;2025-07-09;převedeno na ISO 8601
+denni_zaznamy.csv;162;K2 jiný formát data;14.7.2025;2025-07-14;převedeno na ISO 8601
+denni_zaznamy.csv;171;K2 jiný formát data;17.7.2025;2025-07-17;převedeno na ISO 8601
+denni_zaznamy.csv;176;K2 jiný formát data;21.7.2025;2025-07-21;převedeno na ISO 8601
+denni_zaznamy.csv;183;K2 jiný formát data;24.7.2025;2025-07-24;převedeno na ISO 8601
+denni_zaznamy.csv;186;K2 jiný formát data;26.7.2025;2025-07-26;převedeno na ISO 8601
+denni_zaznamy.csv;189;K2 jiný formát data;28.7.2025;2025-07-28;převedeno na ISO 8601
+denni_zaznamy.csv;203;K2 jiný formát data;5.8.2025;2025-08-05;převedeno na ISO 8601
+denni_zaznamy.csv;212;K2 jiný formát data;12.8.2025;2025-08-12;převedeno na ISO 8601
+denni_zaznamy.csv;218;K2 jiný formát data;15.8.2025;2025-08-15;převedeno na ISO 8601
+denni_zaznamy.csv;68;K3 datum mimo období stavby;2052-06-03;2025-06-03;doplněno podle čísla listu
+denni_zaznamy.csv;5;K4 nejednotný název firmy;Zemni prace Kratochvil;Zemní práce Kratochvíl s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;17;K4 nejednotný název firmy;Betonstav Dvořák;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;21;K4 nejednotný název firmy;Betonstav Dvořák, s. r. o.;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;26;K4 nejednotný název firmy;BETONSTAV DVORAK sro;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;29;K4 nejednotný název firmy;Betonstav Dvořák;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;36;K4 nejednotný název firmy;BETONSTAV DVORAK sro;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;38;K4 nejednotný název firmy;Betonstav Dvořák;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;52;K4 nejednotný název firmy;Betonstav Dvořák, s. r. o.;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;54;K4 nejednotný název firmy;BETONSTAV DVORAK sro;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;64;K4 nejednotný název firmy;INSTALACE BENEŠ;Instalace Beneš s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;73;K4 nejednotný název firmy;Instalace Benes s.r.o.;Instalace Beneš s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;86;K4 nejednotný název firmy;Betonstav Dvořák, s. r. o.;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;90;K4 nejednotný název firmy;Instalace Benes s.r.o.;Instalace Beneš s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;91;K4 nejednotný název firmy;Elektro Pokorny;Elektro Pokorný s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;92;K4 nejednotný název firmy;Betonstav Dvořák, s. r. o.;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;125;K4 nejednotný název firmy;Betonstav Dvořák, s. r. o.;Betonstav Dvořák s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;129;K4 nejednotný název firmy;INSTALACE BENEŠ;Instalace Beneš s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;147;K4 nejednotný název firmy;INSTALACE BENEŠ;Instalace Beneš s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;194;K4 nejednotný název firmy;Fasady Maly sro;Fasády Malý s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;210;K4 nejednotný název firmy;Fasady Maly sro;Fasády Malý s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;214;K4 nejednotný název firmy;Fasady Maly sro;Fasády Malý s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;229;K4 nejednotný název firmy;Fasady Maly sro;Fasády Malý s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;237;K4 nejednotný název firmy;Fasady Maly sro;Fasády Malý s.r.o.;sjednoceno podle číselníku firem
+denni_zaznamy.csv;24;K5 etapa zapsaná kódem místo názvu;E02;E02 (Základy a spodní stavba);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;45;K5 etapa zapsaná kódem místo názvu;E03;E03 (Hrubá stavba 1.–4. NP);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;60;K5 etapa zapsaná kódem místo názvu;E03;E03 (Hrubá stavba 1.–4. NP);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;87;K5 etapa zapsaná kódem místo názvu;E05;E05 (Hrubé rozvody TZB);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;107;K5 etapa zapsaná kódem místo názvu;E03;E03 (Hrubá stavba 1.–4. NP);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;126;K5 etapa zapsaná kódem místo názvu;E05;E05 (Hrubé rozvody TZB);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;134;K5 etapa zapsaná kódem místo názvu;E04;E04 (Plochá střecha);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;146;K5 etapa zapsaná kódem místo názvu;E04;E04 (Plochá střecha);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;178;K5 etapa zapsaná kódem místo názvu;E04;E04 (Plochá střecha);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;215;K5 etapa zapsaná kódem místo názvu;E07;E07 (Vnitřní omítky a SDK);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;223;K5 etapa zapsaná kódem místo názvu;E06;E06 (Okna a zateplení fasády);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;228;K5 etapa zapsaná kódem místo názvu;E07;E07 (Vnitřní omítky a SDK);ověřeno proti harmonogramu, uloženo jako kód etapy
+denni_zaznamy.csv;19;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;46;K6 text v číselném poli;cca 13;13;extrahováno číslo
+denni_zaznamy.csv;76;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;88;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;94;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;103;K6 záporný počet pracovníků;-6;6;převedeno na kladné číslo
+denni_zaznamy.csv;113;K6 odlehlá hodnota (> 30 osob);140;;nastaveno na NULL – pravděpodobný překlep
+denni_zaznamy.csv;123;K6 text v číselném poli;cca 6;6;extrahováno číslo
+denni_zaznamy.csv;141;K6 text v číselném poli;cca 5;5;extrahováno číslo
+denni_zaznamy.csv;169;K6 text v číselném poli;cca 5;5;extrahováno číslo
+denni_zaznamy.csv;202;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;232;K6 chybí počet pracovníků;;;ponecháno prázdné (NULL)
+denni_zaznamy.csv;7;K7 jednotka v číselném poli;5,6 °C;5.6;odstraněna jednotka °C
+denni_zaznamy.csv;34;K7 jednotka v číselném poli;15,0 °C;15.0;odstraněna jednotka °C
+denni_zaznamy.csv;49;K7 jednotka v číselném poli;9,7 °C;9.7;odstraněna jednotka °C
+denni_zaznamy.csv;72;K7 jednotka v číselném poli;17,0 °C;17.0;odstraněna jednotka °C
+denni_zaznamy.csv;96;K7 jednotka v číselném poli;16,9 °C;16.9;odstraněna jednotka °C
+denni_zaznamy.csv;138;K7 jednotka v číselném poli;23,2 °C;23.2;odstraněna jednotka °C
+denni_zaznamy.csv;159;K7 jednotka v číselném poli;16,4 °C;16.4;odstraněna jednotka °C
+denni_zaznamy.csv;205;K7 jednotka v číselném poli;15,5 °C;15.5;odstraněna jednotka °C
+denni_zaznamy.csv;208;K7 jednotka v číselném poli;20,7 °C;20.7;odstraněna jednotka °C
+denni_zaznamy.csv;227;K7 jednotka v číselném poli;18,7 °C;18.7;odstraněna jednotka °C
+denni_zaznamy.csv;10;K8 chybí kdo zapsal;;;ponecháno prázdné
+denni_zaznamy.csv;100;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
+denni_zaznamy.csv;180;K8 chybí kdo zapsal;;Jan Svoboda;doplněno ze stejného listu
+denni_zaznamy.csv;190;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
+denni_zaznamy.csv;192;K8 chybí kdo zapsal;;Petr Novotný;doplněno ze stejného listu
+denni_zaznamy.csv;3;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;4;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;14;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;15;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;20;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;25;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;26;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;54;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;66;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;89;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;101;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;104;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;107;K9 nejednotná jednotka v textu;m³;m3;sjednoceno
+denni_zaznamy.csv;list 37;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;list 64;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 7.4 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;list 95;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 6.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;list 97;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 9.6 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;list 100;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 10.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+denni_zaznamy.csv;list 132;K10 zapsané počasí neodpovídá naměřeným datům;jasno;srážky 17.9 mm (Open-Meteo);označeno příznakem pocasi_nesouhlasi – zápis v deníku se nemění
+zapisy_kontroly_vady.csv;14;K2 jiný formát data;2.4.2025;2025-04-02;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;17;K2 jiný formát data;8.4.2025;2025-04-08;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;22;K2 jiný formát data;30.4.2025;2025-04-30;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;24;K2 jiný formát data;12.5.2025;2025-05-12;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;30;K2 jiný formát data;22.5.2025;2025-05-22;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;48;K2 jiný formát data;24.6.2025;2025-06-24;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;52;K2 jiný formát data;30.6.2025;2025-06-30;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;67;K2 jiný formát data;13.8.2025;2025-08-13;převedeno na ISO 8601
+zapisy_kontroly_vady.csv;10;K11 chybí typ zápisu;;neurčeno;označeno jako neurčeno
+zapisy_kontroly_vady.csv;7;K12 osoba není v seznamu účastníků;Pavel Černý;;ponecháno – nutné ověřit u stavbyvedoucího
+zapisy_kontroly_vady.csv;34;K12 jiný zápis jména;Ing. E. Veselá;Ing. Eva Veselá;přiřazeno podle příjmení
+zapisy_kontroly_vady.csv;7;K13 termín odstranění před datem zjištění;2025-03-19;;označeno – nelze opravit automaticky
+zapisy_kontroly_vady.csv;25;K13 stav 'odstraněno' bez data odstranění;odstraněno;nepotvrzeno;stav změněn na 'nepotvrzeno'
+zapisy_kontroly_vady.csv;30;K13 stav 'odstraněno' bez data odstranění;odstraněno;nepotvrzeno;stav změněn na 'nepotvrzeno'

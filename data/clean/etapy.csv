@@ -1,0 +1,8 @@
+﻿kod_etapy;nazev_etapy;id_firmy;plan_zahajeni;plan_dokonceni;delka_prac_dny;navazuje_na
+E01;Zařízení staveniště a zemní práce;F10;2025-03-03;2025-03-20;14;
+E02;Základy a spodní stavba;F05;2025-03-21;2025-04-23;22;E01
+E03;Hrubá stavba 1.–4. NP;F05;2025-04-24;2025-06-20;40;E02
+E04;Plochá střecha;F09;2025-06-23;2025-07-14;16;E03
+E05;Hrubé rozvody TZB;F08;2025-05-26;2025-07-11;35;E03 (od 50 %)
+E06;Okna a zateplení fasády;F07;2025-07-15;2025-08-25;30;E04
+E07;Vnitřní omítky a SDK;F02;2025-07-14;2025-08-22;30;E05

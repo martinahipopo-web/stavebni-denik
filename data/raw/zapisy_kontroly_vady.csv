@@ -1,0 +1,70 @@
+﻿id_zapisu;cislo_listu;datum;typ_zapisu;popis;misto;zapsal;termin_odstraneni;datum_odstraneni;stav
+Z001;3;2025-03-05;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z002;3;2025-03-05;Kontrola BOZP;Kontrola zajištění otvorů ve stropech bez závad;staveniště;Martin Král;;;uzavřeno
+Z003;8;2025-03-12;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z004;11;2025-03-17;Kontrola BOZP;Upozornění na používání přileb v pracovním prostoru jeřábu;staveniště;Martin Král;;;uzavřeno
+Z005;13;2025-03-19;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z006;16;2025-03-24;Vada;Nedostatečné krytí výztuže základové desky v ose B;základová deska;Pavel Černý;2025-03-19;2025-03-29;odstraněno
+Z007;17;2025-03-25;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z008;18;2025-03-26;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z009;18;2025-03-26;;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z010;19;2025-03-27;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z011;21;2025-03-31;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z012;23;2025-04-02;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z013;23;2.4.2025;Zápis AD;AD upřesňuje kotvení zábradlí lodžií dle detailu D12;celá stavba;Ing. arch. Tomáš Lipa;;;uzavřeno
+Z014;24;2025-04-03;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z015;25;2025-04-04;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;základová deska;Ing. Eva Veselá;;;uzavřeno
+Z016;27;8.4.2025;Kontrola BOZP;Kontrola OOPP a lešení bez závad;staveniště;Martin Král;;;uzavřeno
+Z017;28;2025-04-09;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z018;33;2025-04-16;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z019;36;2025-04-23;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z020;40;2025-04-29;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;1.NP;Ing. Eva Veselá;;;uzavřeno
+Z021;41;30.4.2025;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z022;45;2025-05-07;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z023;47;12.5.2025;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;1.NP;Ing. Eva Veselá;;;uzavřeno
+Z024;48;2025-05-13;Vada;Chybějící zábradlí na okraji stropní desky (BOZP);1.NP;Petr Novotný;2025-05-20;;odstraněno
+Z025;49;2025-05-14;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z026;49;2025-05-14;Kontrola BOZP;Kontrola zajištění otvorů ve stropech bez závad;staveniště;Martin Král;;;uzavřeno
+Z027;53;2025-05-20;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;2.NP;Ing. Eva Veselá;;;uzavřeno
+Z028;54;2025-05-21;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z029;55;22.5.2025;Vada;Štěrkové hnízdo ve stropní desce;strop nad 2.NP;Ing. Eva Veselá;2025-06-05;;odstraněno
+Z030;59;2025-05-28;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;2.NP;Ing. Eva Veselá;;;uzavřeno
+Z031;59;2025-05-28;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z032;61;2025-05-30;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;2.NP;Ing. Eva Veselá;;;uzavřeno
+Z033;61;2025-05-30;Vada;Chybějící prostup pro VZT dle projektu;3.NP;Ing. E. Veselá;2025-06-06;2025-06-10;odstraněno
+Z034;63;2025-06-03;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;3.NP;Ing. Eva Veselá;;;uzavřeno
+Z035;64;2025-06-04;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;3.NP;Ing. Eva Veselá;;;uzavřeno
+Z036;64;2025-06-04;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z037;66;2025-06-06;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;3.NP;Ing. Eva Veselá;;;uzavřeno
+Z038;69;2025-06-11;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;3.NP;Ing. Eva Veselá;;;uzavřeno
+Z039;69;2025-06-11;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z040;70;2025-06-12;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;3.NP;Ing. Eva Veselá;;;uzavřeno
+Z041;74;2025-06-18;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z042;74;2025-06-18;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z043;75;2025-06-19;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z044;75;2025-06-19;Vada;Odchylka svislosti obvodové stěny v ose 3 větší než 10 mm;4.NP;Ing. Eva Veselá;2025-06-26;2025-07-09;odstraněno
+Z045;76;2025-06-20;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z046;78;2025-06-23;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z047;79;24.6.2025;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z048;80;2025-06-25;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z049;80;2025-06-25;Kontrola BOZP;Upozornění na používání přileb v pracovním prostoru jeřábu;staveniště;Martin Král;;;uzavřeno
+Z050;81;2025-06-26;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z051;83;30.6.2025;Kontrola TDS;Převzata výztuž před betonáží, bez připomínek;4.NP;Ing. Eva Veselá;;;uzavřeno
+Z052;84;2025-07-01;Kontrola BOZP;Kontrola zajištění otvorů ve stropech bez závad;staveniště;Martin Král;;;uzavřeno
+Z053;85;2025-07-02;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z054;85;2025-07-02;Vada;Kabelová trasa vedena mimo instalační zónu;3.NP, byt 5;Ing. Eva Veselá;2025-07-09;2025-07-12;odstraněno
+Z055;91;2025-07-09;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z056;96;2025-07-16;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z057;99;2025-07-19;Kontrola BOZP;Kontrola zajištění otvorů ve stropech bez závad;staveniště;Martin Král;;;uzavřeno
+Z058;100;2025-07-21;Vada;Netěsnost oplechování atiky – severní strana;střecha;Ing. Eva Veselá;2025-07-28;2025-07-27;odstraněno
+Z059;102;2025-07-23;Kontrolní den;Kontrolní den – postup prací za harmonogramem, zhotovitel předloží opatření ke zrychlení;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z060;102;2025-07-23;Kontrola BOZP;Upozornění na používání přileb v pracovním prostoru jeřábu;staveniště;Martin Král;;;uzavřeno
+Z061;102;2025-07-23;Vada;Trhliny v omítce u rohu okna;1.NP, byt 4;Petr Novotný;2025-07-30;2025-08-01;odstraněno
+Z062;105;2025-07-26;Vada;Poškozený rám okna při montáži;1.NP, byt 3;Ing. Eva Veselá;2025-08-05;2025-08-12;odstraněno
+Z063;108;2025-07-30;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z064;114;2025-08-06;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z065;118;2025-08-12;Kontrola BOZP;Kontrola OOPP a lešení bez závad;staveniště;Martin Král;;;uzavřeno
+Z066;119;13.8.2025;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z067;125;2025-08-20;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
+Z068;127;2025-08-22;Vada;Nedodržen přesah fasádních desek u nároží;jižní fasáda;Ing. Eva Veselá;2025-08-29;;otevřeno
+Z069;130;2025-08-27;Kontrolní den;Kontrolní den – postup prací odpovídá harmonogramu;celá stavba;Ing. Eva Veselá;;;uzavřeno
